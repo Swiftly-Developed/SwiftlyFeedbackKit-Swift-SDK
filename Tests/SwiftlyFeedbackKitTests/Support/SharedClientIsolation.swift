@@ -14,7 +14,7 @@ struct SharedClientIsolationTrait: TestTrait, SuiteTrait, TestScoping {
         testCase: Test.Case?,
         performing function: @Sendable () async throws -> Void
     ) async throws {
-        await SharedClientLock.shared.acquire()
+        await TestScopeLock.sharedClient.acquire()
         let saved = await MainActor.run {
             let saved = SwiftlyFeedback.current
             SwiftlyFeedback.current = nil
@@ -24,11 +24,11 @@ struct SharedClientIsolationTrait: TestTrait, SuiteTrait, TestScoping {
             try await function()
         } catch {
             await MainActor.run { SwiftlyFeedback.current = saved }
-            await SharedClientLock.shared.release()
+            await TestScopeLock.sharedClient.release()
             throw error
         }
         await MainActor.run { SwiftlyFeedback.current = saved }
-        await SharedClientLock.shared.release()
+        await TestScopeLock.sharedClient.release()
     }
 }
 
@@ -38,8 +38,11 @@ extension Trait where Self == SharedClientIsolationTrait {
 }
 
 /// First come, first served. Held across suspensions, which rules out an `NSLock`.
-private actor SharedClientLock {
-    static let shared = SharedClientLock()
+actor TestScopeLock {
+    /// Guards `SwiftlyFeedback.current`.
+    static let sharedClient = TestScopeLock()
+    /// Guards `SDKLogGate` and `SDKLogger`'s testing sink. See ``LogCaptureIsolationTrait``.
+    static let logging = TestScopeLock()
 
     private var isHeld = false
     private var waiters: [CheckedContinuation<Void, Never>] = []

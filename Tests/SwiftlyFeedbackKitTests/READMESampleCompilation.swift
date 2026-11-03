@@ -121,6 +121,7 @@ enum READMESamples {
     static func views() -> some View {
         VStack {
             FeedbackListView()
+            FeedbackListView(title: String(localized: "Feature Requests"))
             SubmitFeedbackView { }
         }
     }

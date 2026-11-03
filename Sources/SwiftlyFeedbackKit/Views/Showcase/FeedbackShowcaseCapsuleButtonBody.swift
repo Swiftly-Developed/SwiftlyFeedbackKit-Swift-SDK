@@ -12,6 +12,7 @@ struct FeedbackShowcaseCapsuleButtonBody<Label: View>: View {
     let tint: Color
 
     @SwiftUI.Environment(\.isEnabled) private var isEnabled
+    @SwiftUI.Environment(\.colorScheme) private var colorScheme
     @ScaledMetric(relativeTo: .subheadline) private var horizontalPadding = FeedbackShowcaseMetrics.capsuleHorizontalPadding
     @ScaledMetric(relativeTo: .subheadline) private var verticalPadding = 7
     @State private var capsuleSize = CGSize.zero
@@ -41,11 +42,14 @@ struct FeedbackShowcaseCapsuleButtonBody<Label: View>: View {
     }
 
     private var foreground: AnyShapeStyle {
-        switch emphasis {
+        let theme = SwiftlyFeedback.appearance
+        return switch emphasis {
         case .prominent:
-            AnyShapeStyle(Color.white)
+            AnyShapeStyle(theme.voteCountOnPrimaryColor.resolve(for: colorScheme))
         case .bordered, .placeholder:
-            isEnabled ? AnyShapeStyle(tint) : AnyShapeStyle(.secondary)
+            isEnabled
+                ? AnyShapeStyle(theme.voteCountColor?.resolve(for: colorScheme) ?? tint)
+                : AnyShapeStyle(.secondary)
         }
     }
 

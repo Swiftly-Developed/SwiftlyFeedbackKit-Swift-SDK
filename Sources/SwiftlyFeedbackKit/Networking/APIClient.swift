@@ -164,6 +164,12 @@ public actor APIClient {
         try await delete(path: path, body: makeBody(userId))
     }
 
+    /// A DELETE the server answers with 204 and no body.
+    func delete(path: String) async throws {
+        let (data, response) = try await makeRequest(path: path, method: "DELETE")
+        try validateResponse(response, data: data)
+    }
+
     private func decode<T: Decodable & Sendable>(_ data: Data) throws -> T {
         do {
             return try decoder.decode(T.self, from: data)
@@ -334,15 +340,21 @@ public actor APIClient {
         if first.isLegacyArray || page != nil {
             return first.items
         }
-        guard let meta = first.meta, meta.perPage >= 1, !first.items.isEmpty, meta.page < meta.totalPages else {
+        // A first response without `meta.page` answers the page the caller asked for: page 1.
+        guard let meta = first.meta, meta.perPage >= 1, !first.items.isEmpty, (meta.page ?? 1) < meta.totalPages else {
             return first.items
         }
 
         var items = first.items
-        var next = meta.page + 1
+        var next = (meta.page ?? 1) + 1
         var size = meta.perPage
         var totalPages = meta.totalPages
-        while next <= totalPages && next <= Self.maxFollowedPages {
+        var followed = 0
+        while next <= totalPages {
+            guard followed < Self.maxFollowedPages else {
+                Self.logFollowStopped(path: path, requested: next, received: next - 1)
+                break
+            }
             let more = try decodeListPage(
                 type,
                 from: try await validatedData(
@@ -351,21 +363,32 @@ public actor APIClient {
                 ),
                 tolerantElementDrop: tolerantElementDrop
             )
-            if more.isLegacyArray {
+            followed += 1
+            guard !more.isLegacyArray, let moreMeta = more.meta, !more.items.isEmpty else {
+                break
+            }
+            // A proxy that ignores the query answers with a page already read. Its rows
+            // are not appended, so no page is counted twice.
+            guard moreMeta.page == next else {
+                Self.logFollowStopped(path: path, requested: next, received: moreMeta.page)
                 break
             }
             items.append(contentsOf: more.items)
-            guard let moreMeta = more.meta,
-                  moreMeta.perPage >= 1,
-                  !more.items.isEmpty,
-                  moreMeta.page < moreMeta.totalPages else {
+            guard moreMeta.perPage >= 1, next < moreMeta.totalPages else {
                 break
             }
-            next = moreMeta.page + 1
+            next += 1
             size = moreMeta.perPage
             totalPages = moreMeta.totalPages
         }
         return items
+    }
+
+    /// The path and the two page numbers only. Never the query, a key, a user id or a row.
+    private static func logFollowStopped(path: String, requested: Int, received: Int?) {
+        SDKLogger.warning(
+            "stopped following pages of \(path): requested page \(requested), received page \(received.map(String.init) ?? "missing")"
+        )
     }
 
     private static let maxFollowedPages = 100
@@ -388,7 +411,7 @@ public actor APIClient {
     }
 
     private struct ListPageMeta {
-        var page: Int
+        var page: Int?
         var perPage: Int
         var totalPages: Int
     }
@@ -413,7 +436,7 @@ public actor APIClient {
         }
         let metaObject = object["meta"] as? [String: Any]
         let meta = ListPageMeta(
-            page: (metaObject?["page"] as? NSNumber)?.intValue ?? 1,
+            page: (metaObject?["page"] as? NSNumber)?.intValue,
             perPage: (metaObject?["per_page"] as? NSNumber)?.intValue ?? rows.count,
             totalPages: (metaObject?["total_pages"] as? NSNumber)?.intValue ?? 1
         )

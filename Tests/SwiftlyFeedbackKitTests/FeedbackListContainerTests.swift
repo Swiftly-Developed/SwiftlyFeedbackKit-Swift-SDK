@@ -21,4 +21,19 @@ struct FeedbackListContainerTests {
         #expect(FeedbackListView.container(embedsNavigationStack: false, isCompact: true) == .none)
         #expect(FeedbackListView.container(embedsNavigationStack: false, isCompact: false) == .none)
     }
+
+    @Test("With no title the list keeps its own, so existing callers are unchanged")
+    func defaultTitle() {
+        #expect(FeedbackListView.resolvedTitle(nil) == String(localized: .feedbackListTitle))
+        _ = FeedbackListView()
+        _ = FeedbackListView(swiftlyFeedback: nil)
+        _ = FeedbackListView(embedsNavigationStack: false)
+        _ = FeedbackListView(swiftlyFeedback: nil, embedsNavigationStack: false)
+    }
+
+    @Test("A host's title replaces the list's own")
+    func hostTitle() {
+        #expect(FeedbackListView.resolvedTitle("Feature Requests") == "Feature Requests")
+        _ = FeedbackListView(title: "Feature Requests")
+    }
 }

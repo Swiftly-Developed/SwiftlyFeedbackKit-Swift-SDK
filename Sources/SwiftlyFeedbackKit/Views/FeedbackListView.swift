@@ -41,6 +41,14 @@ public struct FeedbackListView: View {
     /// already wrapped it in the one stack the rows push onto.
     private let embedsNavigationStack: Bool
 
+    /// The host's title for the list, or nil for the SDK's own.
+    private let title: String?
+
+    /// What the navigation bar reads.
+    static func resolvedTitle(_ title: String?) -> String {
+        title ?? String(localized: .feedbackListTitle)
+    }
+
     /// What the list wraps itself in on iOS and visionOS.
     enum Container: Equatable {
         case stack
@@ -55,8 +63,25 @@ public struct FeedbackListView: View {
         return isCompact ? .stack : .split
     }
 
-    public init(swiftlyFeedback: SwiftlyFeedback? = nil, embedsNavigationStack: Bool = true) {
+    /// Whether the moderation contact is pinned under the content. The rows would scroll beneath
+    /// it, so a list of rows (or its loading skeleton) carries it as its last row instead.
+    static func pinsContactFooter(state: FeedbackLoadState, branch: FeedbackListBranch) -> Bool {
+        switch state {
+        case .idle, .loading: false
+        case .failed: true
+        case .loaded: branch != .populated
+        }
+    }
+
+    /// - Parameters:
+    ///   - swiftlyFeedback: The client to use, or nil for the shared one.
+    ///   - embedsNavigationStack: Pass false when the list is already inside your own stack.
+    ///   - title: What the navigation bar reads, or nil for the SDK's localized "Feedback". Pass
+    ///     text already localized for your app. A `navigationTitle` applied outside this view
+    ///     does not replace the list's own.
+    public init(swiftlyFeedback: SwiftlyFeedback? = nil, embedsNavigationStack: Bool = true, title: String? = nil) {
         self.embedsNavigationStack = embedsNavigationStack
+        self.title = title
         _viewModel = State(wrappedValue: FeedbackListViewModel(swiftlyFeedback: swiftlyFeedback))
     }
 
@@ -78,7 +103,7 @@ public struct FeedbackListView: View {
                 listColumn
             } detail: {
                 ContentUnavailableView(
-                    String(localized: .feedbackListTitle),
+                    Self.resolvedTitle(title),
                     systemImage: "bubble.left.and.bubble.right"
                 )
             }
@@ -153,10 +178,11 @@ public struct FeedbackListView: View {
             }
             .searchable(
                 text: $viewModel.searchText,
-                placement: .toolbar,
-                prompt: Text(String(localized: .searchPrompt))
+                // The system's short prompt: "Search Feedback" clipped at larger text in the
+                // width of iPad's list column.
+                placement: .toolbar
             )
-            .navigationTitle(String(localized: .feedbackListTitle))
+            .navigationTitle(Self.resolvedTitle(title))
             .tint(theme.primaryColor.resolve(for: colorScheme))
             .toolbar {
                 if !viewModel.hasInvalidApiKey {
@@ -257,7 +283,9 @@ public struct FeedbackListView: View {
                 }
             }
             .safeAreaInset(edge: .bottom) {
-                BoardContactFooter(address: config.moderationContactEmail)
+                if viewModel.hasInvalidApiKey || Self.pinsContactFooter(state: viewModel.state, branch: viewModel.branch) {
+                    BoardContactFooter(address: config.moderationContactEmail)
+                }
             }
             .alert(String(localized: .errorTitle), isPresented: $viewModel.showingError) {
                 Button(String(localized: .errorOk), role: .cancel) {}

@@ -218,19 +218,21 @@ struct SdkParityConfigTests {
         return try String(contentsOf: url, encoding: .utf8)
     }
 
-    /// ⚠️ RECORDED AS SHIPPED (`-15`, the break): the non-deprecated single-argument
-    /// `configure(with:)` defaults to **localhost** while the other five SDKs default to
-    /// production. A shipped app that calls it talks to nothing. Asserted on the source
-    /// because calling `configure` mutates process-global SDK state from a detached Task.
-    @Test("-15 · configure(with:) defaults to localhost — the one SDK of six that does")
-    func configureWithDefaultsToLocalhost() throws {
+    /// `-15`: the single-argument `configure(with:)` defaults to production, as the other
+    /// SDKs do. It was localhost until Ben's decision of 1 Nov 2026. Asserted on the source as
+    /// well, because calling `configure` mutates process-global SDK state from a detached Task.
+    @Test("-15 · configure(with:) defaults to production")
+    func configureWithDefaultsToProduction() throws {
+        #expect(SwiftlyFeedback.defaultEnvironment == .production)
+        #expect(SwiftlyFeedback.defaultEnvironment.serverURL.absoluteString == "https://api.prod.getfeedbackkit.com/api/v1")
+
         let source = try sdkSource("SwiftlyFeedback.swift")
         let configureBody = try #require(
             source.components(separatedBy: "public static func configure(with apiKey: String) {").last?
                 .components(separatedBy: "}").first
         )
-        #expect(configureBody.contains("http://localhost:8080/api/v1"))
-        #expect(!configureBody.contains("api.prod.getfeedbackkit.com"))
+        #expect(configureBody.contains("defaultEnvironment.serverURL"))
+        #expect(!configureBody.contains("localhost"))
     }
 
     /// `-18` — the environment enumeration, pinned per member with its host, plus the

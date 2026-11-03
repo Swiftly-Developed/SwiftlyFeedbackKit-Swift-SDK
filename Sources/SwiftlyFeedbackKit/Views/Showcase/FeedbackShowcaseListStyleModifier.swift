@@ -14,6 +14,8 @@ struct FeedbackShowcaseListStyleModifier: ViewModifier {
         content
             .listStyle(.inset)
             .scrollEdgeEffectStyle(.hard, for: .top)
+            // AppKit's outline has no name of its own.
+            .accessibilityLabel(String(localized: .feedbackListTitle))
         #elseif os(visionOS)
         content
             .listStyle(.grouped)

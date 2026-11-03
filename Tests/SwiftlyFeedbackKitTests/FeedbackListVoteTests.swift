@@ -84,6 +84,89 @@ struct FeedbackListVoteTests {
         #expect(stub.recordedRequests.map(\.method) == ["GET", "POST", "DELETE"])
     }
 
+    @Test("A second tap while the vote is in flight sends nothing")
+    func secondTapIsIgnoredWhileInFlight() async throws {
+        let stub = StubURLProtocol.Session()
+        let unvoted = FeedbackFixtures.make(voteCount: 40, hasVoted: false)
+        let viewModel = try await Self.makeViewModel(stub: stub, items: [unvoted])
+
+        stub.enqueueResponse(data: try Self.voteResponse(VoteResult(feedbackId: unvoted.id, voteCount: 41, hasVoted: true)))
+        // Scripted so an unguarded second request lands on the 409 rather than on the stub's
+        // own "nothing scripted" failure.
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"Already voted"}"#.utf8), statusCode: 409)
+        async let first: Void = viewModel.submitVote(for: unvoted.id, email: nil, notify: false)
+        async let second: Void = viewModel.submitVote(for: unvoted.id, email: nil, notify: false)
+        _ = await (first, second)
+
+        #expect(stub.recordedRequests.map(\.method) == ["GET", "POST"])
+        #expect(viewModel.showingError == false)
+        #expect(viewModel.feedbackItems.first?.voteCount == 41)
+    }
+
+    @Test("A different row can vote while another row's vote is in flight")
+    func otherRowsStayEnabled() async throws {
+        let stub = StubURLProtocol.Session()
+        let one = FeedbackFixtures.make(voteCount: 1, hasVoted: false)
+        let two = FeedbackFixtures.make(voteCount: 2, hasVoted: false)
+        let viewModel = try await Self.makeViewModel(stub: stub, items: [one, two])
+        let body = try Self.voteResponse(VoteResult(feedbackId: one.id, voteCount: 2, hasVoted: true))
+        stub.enqueueResponse(data: body)
+        stub.enqueueResponse(data: body)
+
+        async let first: Void = viewModel.submitVote(for: one.id, email: nil, notify: false)
+        async let second: Void = viewModel.submitVote(for: two.id, email: nil, notify: false)
+        _ = await (first, second)
+
+        #expect(stub.recordedRequests.map(\.method).filter { $0 == "POST" }.count == 2)
+    }
+
+    @Test("The row takes taps again once the request has finished")
+    func inFlightClearsAfterFailure() async throws {
+        let stub = StubURLProtocol.Session()
+        let unvoted = FeedbackFixtures.make(voteCount: 40, hasVoted: false)
+        let viewModel = try await Self.makeViewModel(stub: stub, items: [unvoted])
+
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"nope"}"#.utf8), statusCode: 400)
+        await viewModel.submitVote(for: unvoted.id, email: nil, notify: false)
+        #expect(viewModel.showingError)
+
+        stub.enqueueResponse(data: try Self.voteResponse(VoteResult(feedbackId: unvoted.id, voteCount: 41, hasVoted: true)))
+        await viewModel.submitVote(for: unvoted.id, email: nil, notify: false)
+        #expect(viewModel.feedbackItems.first?.voteCount == 41)
+    }
+
+    @Test("A 409 refreshes the row and shows no error")
+    func conflictRefreshesTheRow() async throws {
+        let stub = StubURLProtocol.Session()
+        let unvoted = FeedbackFixtures.make(voteCount: 40, hasVoted: false)
+        let viewModel = try await Self.makeViewModel(stub: stub, items: [unvoted])
+
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"Already voted"}"#.utf8), statusCode: 409)
+        let fresh = unvoted.applying(VoteResult(feedbackId: unvoted.id, voteCount: 41, hasVoted: true))
+        stub.enqueueResponse(data: try WireCoding.makeEncoder().encode(fresh))
+        await viewModel.submitVote(for: unvoted.id, email: nil, notify: false)
+
+        let row = try #require(viewModel.feedbackItems.first)
+        #expect(row.voteCount == 41)
+        #expect(row.hasVoted)
+        #expect(viewModel.showingError == false)
+        #expect(stub.recordedRequests.map(\.method) == ["GET", "POST", "GET"])
+        #expect(stub.recordedRequests.last?.path == "/api/v1/feedbacks/\(unvoted.id)")
+    }
+
+    @Test("A 409 whose refresh also fails shows the error")
+    func conflictWithFailedRefreshShowsTheError() async throws {
+        let stub = StubURLProtocol.Session()
+        let unvoted = FeedbackFixtures.make(voteCount: 40, hasVoted: false)
+        let viewModel = try await Self.makeViewModel(stub: stub, items: [unvoted])
+
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"Already voted"}"#.utf8), statusCode: 409)
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"boom"}"#.utf8), statusCode: 500)
+        await viewModel.submitVote(for: unvoted.id, email: nil, notify: false)
+
+        #expect(viewModel.showingError)
+    }
+
     @Test("A vote keeps every other field of the row")
     func voteKeepsTheRestOfTheRow() {
         let original = Feedback(
@@ -107,5 +190,54 @@ struct FeedbackListVoteTests {
             mergedAt: original.mergedAt, mergedFeedbackIds: original.mergedFeedbackIds,
             rejectionReason: original.rejectionReason, isHiddenOverLimit: original.isHiddenOverLimit
         ))
+    }
+}
+
+/// The detail screen's vote button has the same race as a list row.
+@Suite("Feedback detail vote")
+@MainActor
+struct FeedbackDetailVoteTests {
+    private static func makeViewModel(stub: StubURLProtocol.Session, feedback: Feedback) -> FeedbackDetailViewModel {
+        let sf = SwiftlyFeedback(
+            apiKey: "sf_test_stub_key_not_a_credential",
+            userId: "user-under-test",
+            baseURL: URL(string: "https://stub.invalid/api/v1")!,
+            session: stub.urlSession
+        )
+        return FeedbackDetailViewModel(feedback: feedback, swiftlyFeedback: sf)
+    }
+
+    @Test("A second tap while the vote is in flight sends nothing")
+    func secondTapIsIgnoredWhileInFlight() async throws {
+        let stub = StubURLProtocol.Session()
+        let unvoted = FeedbackFixtures.make(voteCount: 40, hasVoted: false)
+        let viewModel = Self.makeViewModel(stub: stub, feedback: unvoted)
+        let answer = VoteResult(feedbackId: unvoted.id, voteCount: 41, hasVoted: true)
+        stub.enqueueResponse(data: try WireCoding.makeEncoder().encode(answer))
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"Already voted"}"#.utf8), statusCode: 409)
+
+        async let first: Void = viewModel.submitVote(email: nil, notify: false)
+        async let second: Void = viewModel.submitVote(email: nil, notify: false)
+        _ = await (first, second)
+
+        #expect(stub.recordedRequests.map(\.method) == ["POST"])
+        #expect(viewModel.showingError == false)
+        #expect(viewModel.currentFeedback.voteCount == 41)
+    }
+
+    @Test("A 409 refreshes the feedback and shows no error")
+    func conflictRefreshes() async throws {
+        let stub = StubURLProtocol.Session()
+        let unvoted = FeedbackFixtures.make(voteCount: 40, hasVoted: false)
+        let viewModel = Self.makeViewModel(stub: stub, feedback: unvoted)
+        stub.enqueueResponse(data: Data(#"{"error":true,"reason":"Already voted"}"#.utf8), statusCode: 409)
+        let fresh = unvoted.applying(VoteResult(feedbackId: unvoted.id, voteCount: 41, hasVoted: true))
+        stub.enqueueResponse(data: try WireCoding.makeEncoder().encode(fresh))
+
+        await viewModel.submitVote(email: nil, notify: false)
+
+        #expect(viewModel.currentFeedback.voteCount == 41)
+        #expect(viewModel.currentFeedback.hasVoted)
+        #expect(viewModel.showingError == false)
     }
 }

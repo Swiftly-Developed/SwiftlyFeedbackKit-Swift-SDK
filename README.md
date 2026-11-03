@@ -208,6 +208,10 @@ FeedbackListView()
 
 // With custom instance
 FeedbackListView(swiftlyFeedback: customInstance)
+
+// Your own title on the navigation bar. Without it the bar reads the localized "Feedback".
+// Pass text already localized for your app.
+FeedbackListView(title: String(localized: "Feature Requests"))
 ```
 
 **Features:**
@@ -381,6 +385,10 @@ SwiftlyFeedback.appearance.primaryColor = .adaptive(
 
 // Use system accent color
 SwiftlyFeedback.appearance.primaryColor = .default
+
+// A light primary color needs dark text on the Showcase vote capsule
+SwiftlyFeedback.appearance.voteCountOnPrimaryColor = .color(.black)
+SwiftlyFeedback.appearance.voteCountColor = .color(.primary)
 ```
 
 #### Status Colors

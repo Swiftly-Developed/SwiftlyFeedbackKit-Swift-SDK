@@ -59,7 +59,7 @@ struct SDKContractReviewTests {
         #expect(stub.recordedRequests[0].timeoutInterval == APIClient.requestTimeout)
     }
 
-    @Test("Logs omit the API key, email, and user id")
+    @Test("Logs omit the API key, email, and user id", .isolatedLogCapture)
     func logsOmitCredentialsAndPersonalData() async throws {
         let bucket = OSAllocatedUnfairLock(initialState: [String]())
         let savedGate = SDKLogGate.isEnabled

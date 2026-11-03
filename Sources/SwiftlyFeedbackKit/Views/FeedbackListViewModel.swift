@@ -3,6 +3,9 @@ import SwiftUI
 @MainActor
 @Observable
 final class FeedbackListViewModel {
+    /// Rows whose vote request has not finished. Further taps on them are ignored.
+    @ObservationIgnored private var votesInFlight: Set<UUID> = []
+
     /// Four-state load model; `feedbackItems` and the body arms derive from it.
     private(set) var state: FeedbackLoadState = .idle
     /// Action flag for refreshes over a populated list — state stays `.loaded`
@@ -293,6 +296,17 @@ final class FeedbackListViewModel {
         state = .loaded(Self.sorted(updated, by: selectedSort))
     }
 
+    private func refreshRow(_ feedbackId: UUID, using sf: SwiftlyFeedback) async {
+        do {
+            let fresh = try await sf.getFeedback(id: feedbackId)
+            guard case .loaded(let items) = state else { return }
+            let updated = items.map { $0.id == feedbackId ? fresh : $0 }
+            state = .loaded(Self.sorted(updated, by: selectedSort))
+        } catch {
+            present(error)
+        }
+    }
+
     private func sortFeedback() {
         guard case .loaded(let items) = state else { return }
         // No withAnimation here: the view's `.animation(value:)` observes the
@@ -316,6 +330,7 @@ final class FeedbackListViewModel {
     func toggleVote(for feedback: Feedback) async {
         guard swiftlyFeedback != nil else { return }
         guard !hasInvalidApiKey else { return }
+        guard !votesInFlight.contains(feedback.id) else { return }
 
         let config = SwiftlyFeedback.configuration
 
@@ -356,6 +371,10 @@ final class FeedbackListViewModel {
     func submitVote(for feedbackId: UUID, email: String?, notify: Bool, subscribeToMailingList: Bool? = nil, mailingListEmailTypes: [String]? = nil) async {
         guard let sf = swiftlyFeedback else { return }
         guard !hasInvalidApiKey else { return }
+        // `hasVoted` changes only when the response lands, so a second tap would otherwise take
+        // the same branch and race the first on the server.
+        guard votesInFlight.insert(feedbackId).inserted else { return }
+        defer { votesInFlight.remove(feedbackId) }
 
         do {
             let result: VoteResult
@@ -374,6 +393,9 @@ final class FeedbackListViewModel {
                 )
             }
             applyVote(result)
+        } catch SwiftlyFeedbackError.conflict {
+            // The vote this tap asked for is already stored. Show what the server has.
+            await refreshRow(feedbackId, using: sf)
         } catch let error as SwiftlyFeedbackError where error == .invalidApiKey {
             hasInvalidApiKey = true
         } catch SwiftlyFeedbackError.feedbackLimitReached(let message) {

@@ -131,9 +131,16 @@ struct FeedbackDetailChatView: View {
                         )
                     }
                 }
+                #if os(macOS)
+                // A named container with its text inside. AppKit reports a combined element with
+                // no role, and a static-text role moves the name to the value.
+                .accessibilityElement(children: .contain)
+                .accessibilityLabel(bubble.accessibilityText)
+                #else
                 // One element per comment: sender, text, time, with the translation toggle
                 // folded in as an action. Copy is an action too, as in the context menu.
                 .accessibilityElement(children: .combine)
+                #endif
                 .accessibilityAction(named: String(localized: .commentCopy)) { Self.copyToPasteboard(text) }
                 .accessibilityIdentifier("fbk-comment-bubble-\(comment.id.uuidString)")
                 .padding(.top, startsGroup && index > 0 ? 10 : 0)
@@ -146,6 +153,10 @@ struct FeedbackDetailChatView: View {
         HStack(alignment: .bottom, spacing: 8) {
             TextField(String(localized: .feedbackDetailCommentsAdd), text: $viewModel.newCommentText, axis: .vertical)
                 .textFieldStyle(.plain)
+                #if os(macOS)
+                // AppKit's text view does not read the placeholder as its name.
+                .accessibilityLabel(String(localized: .accessibilityAddComment))
+                #endif
                 .lineLimit(1...5)
                 .padding(.horizontal, 12)
                 .padding(.vertical, 7)

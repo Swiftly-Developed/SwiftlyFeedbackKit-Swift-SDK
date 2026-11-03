@@ -21,6 +21,15 @@ public struct SubmitFeedbackView: View {
         self.onDismiss = onDismiss
     }
 
+    /// The form's small notes. macOS's secondary label misses the contrast audit at this size.
+    private static var noteColor: Color {
+        #if os(macOS)
+        .primary
+        #else
+        .secondary
+        #endif
+    }
+
     public var body: some View {
         NavigationStack {
             Group {
@@ -259,7 +268,7 @@ public struct SubmitFeedbackView: View {
                                 .accessibilityHint(String(localized: .accessibilityFormOptional))
                             Text(String(localized: .feedbackFormEmailFooter))
                                 .font(.footnote)
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(Self.noteColor)
                         }
                     }
 
@@ -288,7 +297,7 @@ public struct SubmitFeedbackView: View {
             if let unmetRequirement = viewModel.unmetRequirement {
                 Text(unmetRequirement)
                     .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Self.noteColor)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .padding(.horizontal)
             }

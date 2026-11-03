@@ -5,11 +5,12 @@ import os
 ///
 /// ## Setup
 ///
-/// Configure the SDK early in your app lifecycle. `configure(with:)` talks to
-/// localhost. Production hosts pass an environment:
+/// Configure the SDK early in your app lifecycle. `configure(with:)` talks to production.
+/// Pass an environment to choose another server, including `.local` for localhost:
 ///
 /// ```swift
-/// SwiftlyFeedback.configure(environment: .production, key: "your_api_key")
+/// SwiftlyFeedback.configure(with: "your_api_key")
+/// SwiftlyFeedback.configure(environment: .local, key: "your_local_key")
 /// ```
 ///
 /// ## Configuration
@@ -281,7 +282,12 @@ public final class SwiftlyFeedback: @unchecked Sendable {
         }
     }
 
-    /// Configure the SDK with your API key (defaults to localhost).
+    /// The server the one-argument ``configure(with:)`` talks to.
+    static let defaultEnvironment = FeedbackEnvironment.production
+
+    /// Configure the SDK with your API key. It talks to the production server.
+    ///
+    /// For localhost, pass ``FeedbackEnvironment/local`` to ``configure(environment:key:)``.
     ///
     /// Call this early in your app lifecycle (e.g., in `App.init()` or `AppDelegate`).
     ///
@@ -291,7 +297,7 @@ public final class SwiftlyFeedback: @unchecked Sendable {
     ///
     /// - Parameter apiKey: Your project's API key from the SwiftlyFeedback dashboard
     public static func configure(with apiKey: String) {
-        configure(with: apiKey, baseURL: URL(string: "http://localhost:8080/api/v1")!)
+        configure(with: apiKey, baseURL: defaultEnvironment.serverURL)
     }
 
     /// Configure the SDK with your API key and custom server URL.
@@ -368,12 +374,35 @@ public final class SwiftlyFeedback: @unchecked Sendable {
     /// SwiftlyFeedback.updateUser(payment: .yearly(99.99))
     /// ```
     ///
+    /// This call does not report whether the server stored the amount. A failure, such as a
+    /// 401 for a bad key, is only logged. Use ``registerPayment(_:)`` to find out.
+    ///
     /// - Parameter payment: The payment amount and frequency
     public static func updateUser(payment: Payment) {
         Task {
             guard let instance = await configuredClient() else { return }
             await instance.updateMRR(payment.mrr)
         }
+    }
+
+    /// Send the user's payment to the server and report the result.
+    ///
+    /// ```swift
+    /// do {
+    ///     try await SwiftlyFeedback.registerPayment(.monthly(9.99))
+    /// } catch {
+    ///     // The server did not store it, for example a 401 for a bad key.
+    /// }
+    /// ```
+    ///
+    /// - Parameter payment: The payment amount and frequency, or `nil` to clear it.
+    /// - Throws: ``SwiftlyFeedbackError``. ``SwiftlyFeedbackError/invalidResponse`` means the SDK
+    ///   was not configured in time.
+    public static func registerPayment(_ payment: Payment?) async throws {
+        guard let instance = await configuredClient() else {
+            throw SwiftlyFeedbackError.invalidResponse
+        }
+        try await instance.registerMRR(payment?.mrr)
     }
 
     /// Clear the user's payment information (e.g., when subscription is cancelled).
@@ -446,15 +475,25 @@ public final class SwiftlyFeedback: @unchecked Sendable {
         await updateUserOnServer(mrr: mrr)
     }
 
+    /// Keeps the amount for later registrations, then reports what the server did with it.
+    func registerMRR(_ mrr: Double?) async throws {
+        storedMRR.withLock { $0 = mrr }
+        try await postRegistration(mrr: mrr)
+    }
+
     private func updateUserOnServer(mrr: Double?) async {
         do {
-            let _: RegisterUserResponse = try await client.postUsingUserId(path: "users/register") { userId in
-                RegisterUserRequest(userId: userId, mrr: mrr)
-            }
+            try await postRegistration(mrr: mrr)
         } catch {
-            // Silently fail - user registration is not critical. The error value can carry
+            // The non-throwing entry points have no caller to tell. The error value can carry
             // a server message, so the log names the type only.
             SDKLogger.error("Failed to register user: \(String(describing: type(of: error)))")
+        }
+    }
+
+    private func postRegistration(mrr: Double?) async throws {
+        let _: RegisterUserResponse = try await client.postUsingUserId(path: "users/register") { userId in
+            RegisterUserRequest(userId: userId, mrr: mrr)
         }
     }
 
@@ -614,6 +653,17 @@ public final class SwiftlyFeedback: @unchecked Sendable {
         try await client.postUsingUserId(path: "feedbacks/\(feedbackId)/comments") { userId in
             CreateCommentRequest(content: content, userId: userId, isAdmin: nil)
         }
+    }
+
+    /// Delete the current user's own comment.
+    ///
+    /// - Parameters:
+    ///   - commentId: The comment to delete.
+    ///   - feedbackId: The feedback item it belongs to.
+    /// - Throws: ``SwiftlyFeedbackError/forbidden(message:)`` when the comment is another user's
+    ///   or a staff reply, or the project is archived.
+    public func deleteComment(_ commentId: UUID, from feedbackId: UUID) async throws {
+        try await client.delete(path: "feedbacks/\(feedbackId)/comments/\(commentId)")
     }
 
     // MARK: - Moderation

@@ -17,7 +17,6 @@ struct FeedbackShowcaseVoteCapsule: View {
         // The arrow is not mirrored in right-to-left layouts: it means "up", not "forward".
         let countLabel = Label {
             Text(voteCount, format: .number)
-                .monospacedDigit()
         } icon: {
             Image(systemName: "arrow.up")
                 .imageScale(.small)

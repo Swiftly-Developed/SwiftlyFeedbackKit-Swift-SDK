@@ -17,6 +17,13 @@ public final class SwiftlyFeedbackTheme {
     /// Primary color used for buttons and accents. Default: `.accentColor`
     public var primaryColor: ThemeColor = .default
 
+    /// The Showcase vote count on a voted capsule, which is filled with ``primaryColor``.
+    /// White by default. Set this when your ``primaryColor`` is too light for white text.
+    public var voteCountOnPrimaryColor: ThemeColor = .color(.white)
+
+    /// The Showcase vote count on an unvoted capsule. `nil`, the default, uses ``primaryColor``.
+    public var voteCountColor: ThemeColor?
+
     /// Badge colors for different statuses
     public var statusColors = StatusColors()
 

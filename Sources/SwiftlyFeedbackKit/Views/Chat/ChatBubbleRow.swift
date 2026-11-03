@@ -143,7 +143,10 @@ public struct ChatBubbleRow<Accessory: View>: View {
                         .font(.caption)
                         // .secondary sampled under 4.5:1 in the contrast audit.
                         .foregroundStyle(.primary)
+                        #if !os(macOS)
+                        // The Mac contrast audit cannot read tabular digits.
                         .monospacedDigit()
+                        #endif
                         .padding(.horizontal, 12)
                 }
             }

@@ -397,19 +397,20 @@ struct FeedbackDetailHeaderView<Vote: View>: View {
 
             HStack(alignment: .firstTextBaseline, spacing: 14) {
                 if config.showStatusBadge {
-                    FeedbackStatusEyebrowView(status: feedback.status)
+                    FeedbackStatusEyebrowView(status: feedback.status, usesPrimaryText: true)
                 }
                 if config.showCategoryBadge {
                     Label(feedback.category.localizedDisplayName, systemImage: feedback.category.iconName)
                         .labelStyle(FeedbackShowcaseBaselineLabelStyle())
                         .font(.footnote)
-                        .foregroundStyle(.secondary)
+                        // .secondary sampled under 4.5:1 in the contrast audit.
+                        .foregroundStyle(.primary)
                 }
                 if let createdAt = feedback.createdAt {
                     Text(String(localized: .feedbackDetailSubmitted(createdAt.formatted(date: .abbreviated, time: .shortened))))
                         .font(.footnote)
-                        .foregroundStyle(.secondary)
-                        .monospacedDigit()
+                        // .secondary sampled under 4.5:1 in the contrast audit.
+                        .foregroundStyle(.primary)
                 }
             }
 
@@ -863,6 +864,9 @@ struct CommentRowView: View {
 @MainActor
 @Observable
 final class FeedbackDetailViewModel {
+    /// Further vote taps are ignored until this is false.
+    @ObservationIgnored private var isVoteInFlight = false
+
     var currentFeedback: Feedback
     var comments: [Comment] = []
     var isLoadingComments = false
@@ -965,6 +969,7 @@ final class FeedbackDetailViewModel {
     func toggleVote() async {
         guard resolvedClient() != nil else { return }
         guard !hasInvalidApiKey else { return }
+        guard !isVoteInFlight else { return }
 
         let config = SwiftlyFeedback.configuration
 
@@ -1004,6 +1009,11 @@ final class FeedbackDetailViewModel {
     func submitVote(email: String?, notify: Bool, subscribeToMailingList: Bool? = nil, mailingListEmailTypes: [String]? = nil) async {
         guard let sf = resolvedClient() else { return }
         guard !hasInvalidApiKey else { return }
+        // `hasVoted` changes only when the response lands, so a second tap would otherwise take
+        // the same branch and race the first on the server.
+        guard !isVoteInFlight else { return }
+        isVoteInFlight = true
+        defer { isVoteInFlight = false }
 
         do {
             let result: VoteResult
@@ -1022,6 +1032,13 @@ final class FeedbackDetailViewModel {
             }
 
             currentFeedback = currentFeedback.applying(result)
+        } catch SwiftlyFeedbackError.conflict {
+            // The vote this tap asked for is already stored. Show what the server has.
+            do {
+                currentFeedback = try await sf.getFeedback(id: currentFeedback.id)
+            } catch {
+                present(error)
+            }
         } catch let error as SwiftlyFeedbackError where error == .invalidApiKey {
             hasInvalidApiKey = true
         } catch SwiftlyFeedbackError.feedbackLimitReached(let message) {

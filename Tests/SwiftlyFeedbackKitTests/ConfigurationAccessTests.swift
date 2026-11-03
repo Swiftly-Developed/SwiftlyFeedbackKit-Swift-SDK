@@ -22,7 +22,7 @@ struct ConfigurationAccessTests {
         #expect(SwiftlyFeedback.configuration.allowUndoVote == true)
     }
 
-    @Test("deprecated config forwards to configuration")
+    @Test("deprecated config forwards to configuration", .isolatedLogCapture)
     func deprecatedConfigForwards() {
         let saved = SwiftlyFeedback.configuration
         let savedUndo = saved.allowUndoVote
@@ -77,7 +77,7 @@ struct ConfigurationAccessTests {
         #expect(SwiftlyFeedback.shared == nil)
     }
 
-    @Test("logging gate follows loggingEnabled")
+    @Test("logging gate follows loggingEnabled", .isolatedLogCapture)
     func loggingGateFollowsTheFlag() {
         let saved = SwiftlyFeedback.configuration.loggingEnabled
         defer {

@@ -35,8 +35,13 @@ struct FeedbackListContentView: View {
                 )
                 .transition(motion.transition(.opacity.combined(with: .move(edge: .top))))
             }
+            BoardContactFooterRow(address: SwiftlyFeedback.configuration.moderationContactEmail)
         }
         .listStyle(.plain)
+        #if os(macOS)
+        // AppKit's outline has no name of its own.
+        .accessibilityLabel(String(localized: .feedbackListTitle))
+        #endif
         .animation(motion.animation(.smooth), value: viewModel.displayedItems)
         .animation(motion.animation(.smooth), value: viewModel.filter)
         .navigationDestination(for: Feedback.self) { feedback in

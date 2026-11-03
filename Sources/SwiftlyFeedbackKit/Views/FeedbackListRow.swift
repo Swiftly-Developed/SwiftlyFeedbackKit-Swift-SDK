@@ -4,6 +4,9 @@ import SwiftUI
 /// `NavigationLink`, so the disclosure, shape, and RTL come from the list. Vote and
 /// translation stay real controls, and the same actions are on the link for when the
 /// list presents the row as a single VoiceOver element.
+///
+/// On iOS and visionOS the row's one trailing affordance is the list's disclosure indicator.
+/// Report and block are in its context menu, and in the detail screen's bar (guideline 1.2).
 struct FeedbackListRow: View {
     @Bindable var viewModel: FeedbackListViewModel
     let feedback: Feedback
@@ -63,6 +66,8 @@ struct FeedbackListRow: View {
                 : "fbk-feedback-row-\(feedback.id.uuidString)"
         )
         #if os(macOS)
+        // AppKit reports this row's link with no role of its own.
+        .accessibilityAddTraits(.isButton)
         // Plain lists were drawing a separator under some rows only. Every row
         // uses the same full-width rule. Showcase rows are one per section and need none.
         .listRowSeparator(style == .classic ? .visible : .hidden)
@@ -132,32 +137,40 @@ struct FeedbackListRow: View {
                 }
             }
             #endif
-
-            #if !os(macOS)
-            moderationMenu
-            #endif
         }
+        #if !os(macOS)
+        .contextMenu {
+            if showsModerationActions {
+                ContentModerationMenuItems(onReport: report, onBlock: block)
+            }
+        }
+        #endif
     }
 
+    private var showsModerationActions: Bool {
+        ModerationMenuVisibility.isVisible(
+            authorUserId: feedback.userId,
+            currentUserId: UserIdentifier.getCurrentUserId()
+        )
+    }
+
+    private func report(_ reason: ContentReportReason) {
+        Task { await viewModel.report(feedback, reason: reason) }
+    }
+
+    private func block() {
+        Task { await viewModel.blockAuthor(of: feedback) }
+    }
+
+    #if os(macOS)
     @ViewBuilder
     private var moderationMenu: some View {
-            if ModerationMenuVisibility.isVisible(
-                authorUserId: feedback.userId,
-                currentUserId: UserIdentifier.getCurrentUserId()
-            ) {
-                ContentModerationMenu(
-                    onReport: { reason in
-                        Task { await viewModel.report(feedback, reason: reason) }
-                    },
-                    onBlock: {
-                        Task { await viewModel.blockAuthor(of: feedback) }
-                    }
-                )
-                #if os(macOS)
+        if showsModerationActions {
+            ContentModerationMenu(onReport: report, onBlock: block)
                 .padding(.top, 4)
-                #endif
-            }
+        }
     }
+    #endif
 
     /// Cached projections plus the localized source- and target-language names.
     /// All `nil` (affordance absent, original text stands) until the cache fills,

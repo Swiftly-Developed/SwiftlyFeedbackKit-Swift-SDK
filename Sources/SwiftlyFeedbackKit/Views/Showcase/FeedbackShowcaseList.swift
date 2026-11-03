@@ -38,6 +38,9 @@ struct FeedbackShowcaseList: View {
                 }
                 .transition(motion.transition(.opacity.combined(with: .move(edge: .top))))
             }
+            Section {
+                BoardContactFooterRow(address: SwiftlyFeedback.configuration.moderationContactEmail)
+            }
         }
         .modifier(FeedbackShowcaseListStyleModifier())
         .animation(motion.animation(.smooth), value: viewModel.displayedItems)
