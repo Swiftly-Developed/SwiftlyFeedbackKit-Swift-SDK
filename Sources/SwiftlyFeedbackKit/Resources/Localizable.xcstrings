@@ -100,6 +100,12 @@
             "value": "Σχόλια χρηστών"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Comentarios"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -343,6 +349,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Δεν υπάρχουν σχόλια χρηστών ακόμη"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aún no hay comentarios"
           }
         },
         "es-US": {
@@ -590,6 +602,12 @@
             "value": "Γίνετε ο πρώτος που θα μοιραστεί τις σκέψεις του!"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "¡Sé el primero en compartir tu opinión!"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -833,6 +851,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Υποβολή σχολίων"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enviar comentarios"
           }
         },
         "es-US": {
@@ -1080,6 +1104,12 @@
             "value": "Δεν υπάρχουν σχόλια ακόμη"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aún no hay comentarios"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -1251,6 +1281,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Napište první komentář." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Vær den første til at dele dine tanker." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Γίνετε ο πρώτος που θα μοιραστεί τις σκέψεις του." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Sé el primero en compartir tu opinión." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Sé el primero en compartir tu opinión." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Ole esimene, kes oma mõtteid jagab." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Izan zure iritzia partekatzen lehena." } },
@@ -1374,6 +1405,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Προσθήκη σχολίου..."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Agrega un comentario..."
           }
         },
         "es-US": {
@@ -1621,6 +1658,12 @@
             "value": "Υποβλήθηκε %@"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enviado %@"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -1864,6 +1907,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Τίτλος"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Título"
           }
         },
         "es-US": {
@@ -2111,6 +2160,12 @@
             "value": "Σύντομη περίληψη των σχολίων σας"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Breve resumen de tus comentarios"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -2354,6 +2409,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Περιγραφή"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Descripción"
           }
         },
         "es-US": {
@@ -2601,6 +2662,12 @@
             "value": "Κατηγορία"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Categoría"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -2844,6 +2911,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Email (προαιρετικό)"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correo electrónico (opcional)"
           }
         },
         "es-US": {
@@ -3091,6 +3164,12 @@
             "value": "Για διευκρινιστικές ερωτήσεις"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Para preguntas de seguimiento"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -3336,6 +3415,12 @@
             "value": "Προαιρετικό - για διευκρινιστικές ερωτήσεις"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Opcional - para preguntas de seguimiento"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -3507,6 +3592,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Pro odeslání zpětné vazby přidejte popis." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tilføj en beskrivelse for at sende din feedback." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Προσθέστε μια περιγραφή για να υποβάλετε τα σχόλιά σας." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Agrega una descripción para enviar tus comentarios." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Agrega una descripción para enviar tus comentarios." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Lisa kirjeldus, et tagasisidet saata." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Gehitu deskribapen bat zure iritzia bidaltzeko." } },
@@ -3558,6 +3644,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Pro odeslání zpětné vazby přidejte název." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tilføj en titel for at sende din feedback." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Προσθέστε έναν τίτλο για να υποβάλετε τα σχόλιά σας." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Agrega un título para enviar tus comentarios." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Agrega un título para enviar tus comentarios." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Lisa pealkiri, et tagasisidet saata." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Gehitu izenburu bat zure iritzia bidaltzeko." } },
@@ -3681,6 +3768,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ακύρωση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cancelar"
           }
         },
         "es-US": {
@@ -3928,6 +4021,12 @@
             "value": "Υποβολή"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Enviar"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -4171,6 +4270,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ψηφοφορία"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Votar"
           }
         },
         "es-US": {
@@ -4418,6 +4523,12 @@
             "value": "Ψηφίσατε"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Votado"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -4663,6 +4774,12 @@
             "value": "Ανανέωση"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Actualizar"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -4834,6 +4951,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Sdílet" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Del" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Κοινή χρήση" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Compartir" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Compartir" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Jaga" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Partekatu" } },
@@ -4957,6 +5075,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ταξινόμηση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ordenar"
           }
         },
         "es-US": {
@@ -5130,6 +5254,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Řazení a filtry" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Sortér og filtrer" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Ταξινόμηση και φίλτρα" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Ordenar y filtrar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Ordenar y filtrar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Sordi ja filtreeri" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ordenatu eta iragazi" } },
@@ -5253,6 +5378,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Κατάσταση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Estado"
           }
         },
         "es-US": {
@@ -5426,6 +5557,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Zobrazit originál" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Vis original" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Εμφάνιση πρωτοτύπου" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Mostrar original" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Mostrar original" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kuva originaal" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Erakutsi jatorrizkoa" } },
@@ -5477,6 +5609,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Zobrazit překlad" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Vis oversættelse" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Εμφάνιση μετάφρασης" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Mostrar traducción" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Mostrar traducción" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kuva tõlge" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Erakutsi itzulpena" } },
@@ -5601,6 +5734,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Γλώσσα συσκευής"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Idioma del dispositivo"
           }
         },
         "es-US": {
@@ -5849,6 +5988,12 @@
             "value": "Μετάφραση σε"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Traducir a"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -6020,6 +6165,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Přeloženo z jazyka: %@" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Oversat fra %@" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Μετάφραση από: %@" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Traducido del %@" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Traducido del %@" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tõlgitud keelest: %@" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Jatorrizko hizkuntza: %@" } },
@@ -6141,6 +6287,12 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@ → %2$@"
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "needs_review",
             "value": "%1$@ → %2$@"
@@ -6391,6 +6543,12 @@
             "value": "Όλα"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Todos"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -6562,6 +6720,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Vymazat hledání" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ryd søgning" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Καθαρισμός αναζήτησης" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Borrar búsqueda" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Borrar búsqueda" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tühjenda otsing" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Garbitu bilaketa" } },
@@ -6613,6 +6772,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Vašemu hledání neodpovídá žádná zpětná vazba." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ingen feedback matcher din søgning." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Κανένα σχόλιο χρήστη δεν ταιριάζει με την αναζήτησή σας." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Ningún comentario coincide con tu búsqueda." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Ningún comentario coincide con tu búsqueda." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Sinu otsingule ei vasta ükski tagasiside." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ez dago zure bilaketarekin bat datorren iritzirik." } },
@@ -6664,6 +6824,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Žádné výsledky" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ingen resultater" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Κανένα αποτέλεσμα" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Sin resultados" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Sin resultados" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tulemusi pole" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Emaitzarik ez" } },
@@ -6715,6 +6876,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Hledat ve zpětné vazbě" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Søg i feedback" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αναζήτηση σχολίων χρηστών" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Buscar comentarios" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Buscar comentarios" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Otsi tagasisidet" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Bilatu iritziak" } },
@@ -6838,6 +7000,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ψήφοι"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Votos"
           }
         },
         "es-US": {
@@ -7085,6 +7253,12 @@
             "value": "Νεότερα"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Más recientes"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -7328,6 +7502,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Παλαιότερα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Más antiguos"
           }
         },
         "es-US": {
@@ -7575,6 +7755,12 @@
             "value": "Σχόλια"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Comentarios"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -7741,6 +7927,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Administrátor" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Admin" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Διαχειριστής" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Administrador" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Administrador" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Administraator" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Administratzailea" } },
@@ -7787,6 +7974,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Kopírovat" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Kopiér" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αντιγραφή" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Copiar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Copiar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kopeeri" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Kopiatu" } },
@@ -7833,6 +8021,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Já" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Mig" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Εγώ" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Yo" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Yo" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Mina" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ni" } },
@@ -7956,6 +8145,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ομάδα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Equipo"
           }
         },
         "es-US": {
@@ -8203,6 +8398,12 @@
             "value": "Χρήστης"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Usuario"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -8446,6 +8647,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Σε αναμονή"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pendiente"
           }
         },
         "es-US": {
@@ -8693,6 +8900,12 @@
             "value": "Εγκρίθηκε"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aprobado"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -8938,6 +9151,12 @@
             "value": "Σε εξέλιξη"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "En curso"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -9178,6 +9397,12 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "TestFlight"
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "needs_review",
             "value": "TestFlight"
@@ -9428,6 +9653,12 @@
             "value": "Ολοκληρώθηκε"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Completado"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -9671,6 +9902,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Απορρίφθηκε"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Rechazado"
           }
         },
         "es-US": {
@@ -9918,6 +10155,12 @@
             "value": "Λόγος απόρριψης"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Motivo del rechazo"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -10161,6 +10404,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Αίτημα λειτουργίας"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solicitud de función"
           }
         },
         "es-US": {
@@ -10408,6 +10657,12 @@
             "value": "Αναφορά σφάλματος"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informe de error"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -10651,6 +10906,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Βελτίωση"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mejora"
           }
         },
         "es-US": {
@@ -10898,6 +11159,12 @@
             "value": "Άλλο"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Otro"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -11143,6 +11410,12 @@
             "value": "Σφάλμα"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Error"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -11383,6 +11656,12 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "OK"
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "needs_review",
             "value": "OK"
@@ -11633,6 +11912,12 @@
             "value": "Παρουσιάστηκε σφάλμα"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Se produjo un error"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -11878,6 +12163,12 @@
             "value": "Η υποβολή είναι απενεργοποιημένη"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Envío desactivado"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -12121,6 +12412,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Η υποβολή σχολίων δεν είναι διαθέσιμη. Μπορείτε ακόμη να ψηφίσετε υπάρχοντα σχόλια χρηστών."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No es posible enviar comentarios. Aún puedes votar por los comentarios existentes."
           }
         },
         "es-US": {
@@ -12586,6 +12883,24 @@
                 "stringUnit": {
                   "state": "needs_review",
                   "value": "%lld σχόλια"
+                }
+              }
+            }
+          }
+        },
+        "es-419": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld comentario"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "needs_review",
+                  "value": "%lld comentarios"
                 }
               }
             }
@@ -13226,6 +13541,12 @@
             "value": "Σφάλμα διαμόρφωσης"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Error de configuración"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -13469,6 +13790,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Το σύστημα σχολίων δεν έχει διαμορφωθεί σωστά. Επικοινωνήστε με τους προγραμματιστές της εφαρμογής για βοήθεια."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El sistema de comentarios no está configurado correctamente. Comunícate con los desarrolladores de la app para obtener ayuda."
           }
         },
         "es-US": {
@@ -13716,6 +14043,12 @@
             "value": "Αυτό το έργο έχει φτάσει το όριο σχολίων χρηστών. Επικοινωνήστε με τον κάτοχο του έργου για αναβάθμιση."
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Este proyecto alcanzó su límite de comentarios. Comunícate con el propietario del proyecto para mejorar el plan."
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -13887,6 +14220,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Neplatný požadavek" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ugyldig anmodning" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Μη έγκυρο αίτημα" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Solicitud no válida" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Solicitud no válida" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Vigane päring" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Eskaera baliogabea" } },
@@ -13938,6 +14272,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Konflikt - prostředek již existuje" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Konflikt - ressourcen findes allerede" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Διένεξη - ο πόρος υπάρχει ήδη" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Conflicto: el recurso ya existe" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Conflicto: el recurso ya existe" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Konflikt - ressurss on juba olemas" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Gatazka: baliabidea badago lehendik" } },
@@ -13989,6 +14324,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Odpověď se nepodařilo dekódovat: %@" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Kunne ikke afkode svar: %@" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αποτυχία αποκωδικοποίησης απόκρισης: %@" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "No se pudo decodificar la respuesta: %@" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "No se pudo decodificar la respuesta: %@" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Vastuse dekodeerimine ebaõnnestus: %@" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ezin izan da erantzuna deskodetu: %@" } },
@@ -14040,6 +14376,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "K této akci nemáte oprávnění" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Du har ikke tilladelse til at gøre det" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Δεν έχετε άδεια για αυτή την ενέργεια" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "No tienes permiso para hacer eso" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "No tienes permiso para hacer eso" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Sul pole selleks luba" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ez duzu horretarako baimenik" } },
@@ -14091,6 +14428,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Neplatná odpověď serveru" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ugyldigt svar fra serveren" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Μη έγκυρη απόκριση από τον διακομιστή" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Respuesta no válida del servidor" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Respuesta no válida del servidor" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Serverilt saadi vigane vastus" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Zerbitzariaren erantzun baliogabea" } },
@@ -14142,6 +14480,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Zpětnou vazbu nelze načíst" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Kunne ikke indlæse feedback" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Δεν ήταν δυνατή η φόρτωση των σχολίων" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "No se pudieron cargar los comentarios" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "No se pudieron cargar los comentarios" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tagasisidet ei õnnestunud laadida" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ezin izan dira iritziak kargatu" } },
@@ -14193,6 +14532,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Tato metrika není s klíčem API k dispozici" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Den måling er ikke tilgængelig med en API-nøgle" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αυτή η μέτρηση δεν είναι διαθέσιμη με κλειδί API" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Esa métrica no está disponible con una clave de API" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Esa métrica no está disponible con una clave de API" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "See mõõdik pole API-võtmega saadaval" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Metrika hori ez dago erabilgarri API gako batekin" } },
@@ -14244,6 +14584,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Chyba sítě: %@" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Netværksfejl: %@" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Σφάλμα δικτύου: %@" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Error de red: %@" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Error de red: %@" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Võrguviga: %@" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Sareko errorea: %@" } },
@@ -14295,6 +14636,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Prostředek nebyl nalezen" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ressourcen blev ikke fundet" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Ο πόρος δεν βρέθηκε" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "No se encontró el recurso" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "No se encontró el recurso" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Ressurssi ei leitud" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Ez da baliabidea aurkitu" } },
@@ -14346,6 +14688,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Příliš mnoho požadavků. Zkuste to prosím za chvíli znovu" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "For mange anmodninger. Prøv igen om lidt" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Πάρα πολλά αιτήματα. Δοκιμάστε ξανά σε λίγο" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Demasiadas solicitudes. Vuelve a intentarlo en un momento" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Demasiadas solicitudes. Vuelve a intentarlo en un momento" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Liiga palju päringuid. Proovi varsti uuesti" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Eskaera gehiegi. Saiatu berriro laster" } },
@@ -14397,6 +14740,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Zkusit znovu" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Prøv igen" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Δοκιμάστε ξανά" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Reintentar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Reintentar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Proovi uuesti" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Saiatu berriro" } },
@@ -14448,6 +14792,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Chyba serveru (stavový kód: %lld)" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Serverfejl (statuskode: %lld)" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Σφάλμα διακομιστή (κωδικός κατάστασης: %lld)" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Error del servidor (código de estado: %lld)" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Error del servidor (código de estado: %lld)" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Serveri viga (olekukood: %lld)" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Zerbitzariaren errorea (egoera-kodea: %lld)" } },
@@ -14499,6 +14844,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Tato data jsou k dispozici pouze v placeném tarifu" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Disse data er kun tilgængelige med et betalt abonnement" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αυτά τα δεδομένα είναι διαθέσιμα μόνο σε συνδρομητικό πρόγραμμα" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Esos datos solo están disponibles en un plan de pago" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Esos datos solo están disponibles en un plan de pago" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Need andmed on saadaval ainult tasulise paketiga" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Datu horiek ordainpeko plan batean bakarrik daude erabilgarri" } },
@@ -14550,6 +14896,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Neplatný klíč API nebo neoprávněný přístup" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ugyldig API-nøgle eller uautoriseret adgang" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Μη έγκυρο κλειδί API ή μη εξουσιοδοτημένη πρόσβαση" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Clave de API no válida o acceso no autorizado" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Clave de API no válida o acceso no autorizado" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Vigane API-võti või volitamata juurdepääs" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "API gako baliogabea edo baimenik gabeko sarbidea" } },
@@ -14673,6 +15020,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ψηφίστε αυτό το σχόλιο"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Votar por este comentario"
           }
         },
         "es-US": {
@@ -14920,6 +15273,12 @@
             "value": "Email (προαιρετικό)"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correo electrónico (opcional)"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -15163,6 +15522,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "onoma@email.com"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "tu@correo.com"
           }
         },
         "es-US": {
@@ -15410,6 +15775,12 @@
             "value": "Δώστε το email σας για να λαμβάνετε ενημερώσεις κατάστασης για αυτό το σχόλιο."
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ingresa tu correo electrónico para recibir actualizaciones de estado de este comentario."
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -15653,6 +16024,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Ειδοποίηση για αλλαγές κατάστασης"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Notificarme de cambios de estado"
           }
         },
         "es-US": {
@@ -15900,6 +16277,12 @@
             "value": "Λάβετε email όταν αυτό το σχόλιο εγκριθεί, τεθεί σε εξέλιξη ή ολοκληρωθεί."
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Recibe un correo cuando este comentario se apruebe, esté en curso o se complete."
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -16143,6 +16526,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Παράλειψη"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Omitir"
           }
         },
         "es-US": {
@@ -16390,6 +16779,12 @@
             "value": "Ψηφοφορία"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Votar"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -16633,6 +17028,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Εγγραφή στη λίστα αλληλογραφίας"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suscribirse a la lista de correo"
           }
         },
         "es-US": {
@@ -16880,6 +17281,12 @@
             "value": "Λειτουργικά email (ενημερώσεις κατάστασης, λογαριασμός)"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correos operativos (actualizaciones de estado, cuenta)"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -17125,6 +17532,12 @@
             "value": "Email μάρκετινγκ (ενημερωτικά δελτία, προσφορές)"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Correos de marketing (boletines, promociones)"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -17358,6 +17771,10 @@
           "one": { "stringUnit": { "state": "needs_review", "value": "%lld ψήφος" } },
           "other": { "stringUnit": { "state": "needs_review", "value": "%lld ψήφοι" } }
         } } },
+        "es-419": { "variations": { "plural": {
+          "one": { "stringUnit": { "state": "needs_review", "value": "%lld voto" } },
+          "other": { "stringUnit": { "state": "needs_review", "value": "%lld votos" } }
+        } } },
         "es-US": { "variations": { "plural": {
           "one": { "stringUnit": { "state": "needs_review", "value": "%lld voto" } },
           "other": { "stringUnit": { "state": "needs_review", "value": "%lld votos" } }
@@ -17492,6 +17909,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Stav: %@" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Status: %@" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Κατάσταση: %@" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Estado: %@" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Estado: %@" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Olek: %@" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Egoera: %@" } },
@@ -17537,6 +17955,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Kategorie: %@" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Kategori: %@" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Κατηγορία: %@" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Categoría: %@" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Categoría: %@" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kategooria: %@" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Kategoria: %@" } },
@@ -17649,6 +18068,10 @@
         "el": { "variations": { "plural": {
           "one": { "stringUnit": { "state": "needs_review", "value": "%lld σχόλιο" } },
           "other": { "stringUnit": { "state": "needs_review", "value": "%lld σχόλια" } }
+        } } },
+        "es-419": { "variations": { "plural": {
+          "one": { "stringUnit": { "state": "needs_review", "value": "%lld comentario" } },
+          "other": { "stringUnit": { "state": "needs_review", "value": "%lld comentarios" } }
         } } },
         "es-US": { "variations": { "plural": {
           "one": { "stringUnit": { "state": "needs_review", "value": "%lld comentario" } },
@@ -17784,6 +18207,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Důvod zamítnutí: %@" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Årsag til afvisning: %@" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Λόγος απόρριψης: %@" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Motivo del rechazo: %@" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Motivo del rechazo: %@" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tagasilükkamise põhjus: %@" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Baztertzeko arrazoia: %@" } },
@@ -17829,6 +18253,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Dvojitým klepnutím hlasujte" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tryk to gange for at stemme" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αγγίξτε δύο φορές για να ψηφίσετε" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para votar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para votar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Hääletamiseks topeltpuuduta" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Sakatu birritan bozkatzeko" } },
@@ -17874,6 +18299,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Dvojitým klepnutím odeberte svůj hlas" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tryk to gange for at fjerne din stemme" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αγγίξτε δύο φορές για να αφαιρέσετε την ψήφο σας" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para quitar tu voto" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para quitar tu voto" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Hääle eemaldamiseks topeltpuuduta" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Sakatu birritan zure botoa kentzeko" } },
@@ -17925,6 +18351,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Přihlásí tuto e-mailovou adresu k odběru novinek o produktech a propagačních e-mailů." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tilmelder denne e-mailadresse produktnyheder og markedsføringsmails." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Εγγράφει αυτή τη διεύθυνση email σε νέα προϊόντων και προωθητικά email." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Suscribe este correo electrónico a noticias de productos y correos promocionales." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Suscribe este correo electrónico a noticias de productos y correos promocionales." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tellib sellele e-posti aadressile tooteuudised ja turunduskirjad." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Helbide elektroniko hau produktu-berrietara eta mezu promozionaletara harpidetzen du." } },
@@ -17976,6 +18403,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Přihlásí tuto e-mailovou adresu k odběru e-mailů o službě a účtu." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tilmelder denne e-mailadresse service- og kontomails." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Εγγράφει αυτή τη διεύθυνση email σε email υπηρεσίας και λογαριασμού." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Suscribe este correo electrónico a correos del servicio y de la cuenta." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Suscribe este correo electrónico a correos del servicio y de la cuenta." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tellib sellele e-posti aadressile teenuse- ja kontokirjad." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Helbide elektroniko hau zerbitzuko eta kontuko mezuetara harpidetzen du." } },
@@ -18027,6 +18455,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Vyžaduje e-mailovou adresu. Pošle e-mail, když se změní stav tohoto návrhu." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Kræver en e-mailadresse. Sender en e-mail, når status for denne feedback ændres." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Απαιτεί διεύθυνση email. Στέλνει email όταν αλλάζει η κατάσταση αυτού του σχολίου." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Requiere un correo electrónico. Envía un correo cuando cambia el estado de este comentario." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Requiere un correo electrónico. Envía un correo cuando cambia el estado de este comentario." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Nõuab e-posti aadressi. Saadab e-kirja, kui selle tagasiside olek muutub." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Helbide elektroniko bat behar da. Mezu bat bidaltzen du iritzi honen egoera aldatzen denean." } },
@@ -18072,6 +18501,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Hlasování je uzavřeno" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Afstemningen er lukket" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Η ψηφοφορία έκλεισε" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "La votación está cerrada" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "La votación está cerrada" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Hääletus on suletud" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Bozketa itxita dago" } },
@@ -18117,6 +18547,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Hlasováno" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Stemt" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Ψηφίσατε" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Votado" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Votado" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Hääletatud" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Bozkatuta" } },
@@ -18162,6 +18593,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Nehlasováno" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Ikke stemt" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Δεν ψηφίσατε" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Sin votar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Sin votar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Pole hääletatud" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Bozkatu gabe" } },
@@ -18207,6 +18639,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Dvojitým klepnutím zobrazíte podrobnosti" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tryk to gange for at se detaljer" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αγγίξτε δύο φορές για προβολή λεπτομερειών" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para ver los detalles" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para ver los detalles" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Üksikasjade vaatamiseks topeltpuuduta" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Sakatu birritan xehetasunak ikusteko" } },
@@ -18252,6 +18685,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Načítání zpětné vazby" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Indlæser feedback" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Φόρτωση σχολίων χρηστών" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Cargando comentarios" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Cargando comentarios" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tagasiside laadimine" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Iritziak kargatzen" } },
@@ -18297,6 +18731,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Načítání komentářů" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Indlæser kommentarer" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Φόρτωση σχολίων" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Cargando comentarios" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Cargando comentarios" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kommentaaride laadimine" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Iruzkinak kargatzen" } },
@@ -18348,6 +18783,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Obnovování zpětné vazby…" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Opdaterer feedback…" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Ανανέωση σχολίων χρηστών…" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Actualizando comentarios…" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Actualizando comentarios…" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tagasiside värskendamine…" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Iritziak freskatzen…" } },
@@ -18393,6 +18829,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Přidat komentář" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tilføj en kommentar" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Προσθήκη σχολίου" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Agregar un comentario" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Agregar un comentario" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Lisa kommentaar" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Gehitu iruzkin bat" } },
@@ -18438,6 +18875,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Odeslat komentář" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Send kommentar" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Δημοσίευση σχολίου" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Publicar comentario" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Publicar comentario" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Postita kommentaar" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Argitaratu iruzkina" } },
@@ -18483,6 +18921,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Povinné" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Påkrævet" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Απαιτείται" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Obligatorio" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Obligatorio" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kohustuslik" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Derrigorrezkoa" } },
@@ -18528,6 +18967,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Nepovinné" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Valgfri" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Προαιρετικό" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Opcional" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Opcional" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Valikuline" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Aukerakoa" } },
@@ -18573,6 +19013,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Povinné. Podrobně popište svou zpětnou vazbu" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Påkrævet. Beskriv din feedback i detaljer" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Απαιτείται. Περιγράψτε αναλυτικά τα σχόλιά σας" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Obligatorio. Describe tus comentarios en detalle" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Obligatorio. Describe tus comentarios en detalle" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Kohustuslik. Kirjelda oma tagasisidet üksikasjalikult" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Derrigorrezkoa. Deskribatu zure iritzia xehetasunez" } },
@@ -18618,6 +19059,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Dvojitým klepnutím odešlete zpětnou vazbu" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tryk to gange for at sende feedback" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αγγίξτε δύο φορές για υποβολή σχολίων" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para enviar comentarios" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Toca dos veces para enviar comentarios" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tagasiside saatmiseks topeltpuuduta" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Sakatu birritan iritzia bidaltzeko" } },
@@ -18663,6 +19105,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Pro odeslání vyplňte povinná pole" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Udfyld de påkrævede felter for at sende" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Συμπληρώστε τα υποχρεωτικά πεδία για υποβολή" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Completa los campos obligatorios para enviar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Completa los campos obligatorios para enviar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Saatmiseks täida kohustuslikud väljad" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Bete derrigorrezko eremuak bidaltzeko" } },
@@ -18708,6 +19151,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Odesílání zpětné vazby" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Sender feedback" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Υποβολή σχολίων" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Enviando comentarios" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Enviando comentarios" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Tagasiside saatmine" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Iritzia bidaltzen" } },
@@ -18759,6 +19203,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Přepíná mezi přeloženým a původním textem." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Skifter mellem den oversatte tekst og originalen." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Εναλλάσσει μεταξύ του μεταφρασμένου κειμένου και του πρωτοτύπου." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Alterna entre el texto traducido y el original." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Alterna entre el texto traducido y el original." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Vahetab tõlgitud teksti ja originaali vahel." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Itzulitako testuaren eta jatorrizkoaren artean txandakatzen du." } },
@@ -18883,6 +19328,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Μετάφραση από: %1$@, σε: %2$@"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Traducido del %1$@ al %2$@"
           }
         },
         "es-US": {
@@ -19131,6 +19582,12 @@
             "value": "Ταξινόμηση κατά"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ordenar por"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -19375,6 +19832,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Φίλτρο"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Filtrar"
           }
         },
         "es-US": {
@@ -19623,6 +20086,12 @@
             "value": "Κατηγορία"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Categoría"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -19867,6 +20336,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Όλες οι καταστάσεις"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Todos los estados"
           }
         },
         "es-US": {
@@ -20115,6 +20590,12 @@
             "value": "Όλες οι κατηγορίες"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Todas las categorías"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -20359,6 +20840,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Καθαρισμός φίλτρων"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Borrar filtros"
           }
         },
         "es-US": {
@@ -20607,6 +21094,12 @@
             "value": "Αιτήματα λειτουργιών"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Solicitudes de funciones"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -20851,6 +21344,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Αναφορές σφαλμάτων"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Informes de errores"
           }
         },
         "es-US": {
@@ -21099,6 +21598,12 @@
             "value": "Βελτιώσεις"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mejoras"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -21343,6 +21848,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Άλλα"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Otros"
           }
         },
         "es-US": {
@@ -21591,6 +22102,12 @@
             "value": "Φιλτράρισμα κατά: %@"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Filtrado por %@"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -21832,6 +22349,12 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@\u00A0· %2$@"
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "needs_review",
             "value": "%1$@\u00A0· %2$@"
@@ -22083,6 +22606,12 @@
             "value": "Καθαρισμός"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Borrar"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -22327,6 +22856,12 @@
           "stringUnit": {
             "state": "needs_review",
             "value": "Κανένα αίτημα δεν ταιριάζει"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "No hay solicitudes que coincidan"
           }
         },
         "es-US": {
@@ -22575,6 +23110,12 @@
             "value": "Κανένα αίτημα δεν ταιριάζει με τα επιλεγμένα φίλτρα."
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ninguna solicitud coincide con los filtros seleccionados."
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -22821,6 +23362,12 @@
             "value": "Φιλτράρισμα κατά: %@"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Filtrado por %@"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -23062,6 +23609,12 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "%1$@, %2$@"
+          }
+        },
+        "es-419": {
           "stringUnit": {
             "state": "needs_review",
             "value": "%1$@, %2$@"
@@ -23313,6 +23866,12 @@
             "value": "Καθαρισμός φίλτρων"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Borrar filtros"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -23559,6 +24118,12 @@
             "value": "Ψηφίσατε. Οι ψήφοι δεν μπορούν να αφαιρεθούν"
           }
         },
+        "es-419": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ya votaste. Los votos no se pueden quitar"
+          }
+        },
         "es-US": {
           "stringUnit": {
             "state": "needs_review",
@@ -23725,6 +24290,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Akce s obsahem" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Indholdshandlinger" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Ενέργειες περιεχομένου" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Acciones de contenido" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Acciones de contenido" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Sisu toimingud" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Edukiaren ekintzak" } },
@@ -23771,6 +24337,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Tato osoba je zablokovaná. Její příspěvky a komentáře se vám nezobrazují." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Denne person er blokeret. Personens opslag og kommentarer er skjult for dig." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αυτό το άτομο έχει αποκλειστεί. Οι δημοσιεύσεις και τα σχόλιά του είναι κρυφά για εσάς." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Esta persona está bloqueada. Sus publicaciones y comentarios están ocultos para ti." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Esta persona está bloqueada. Sus publicaciones y comentarios están ocultos para ti." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "See inimene on blokeeritud. Tema postitused ja kommentaarid on sinu eest peidetud." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Pertsona hau blokeatuta dago. Bere argitalpenak eta iruzkinak ezkutatuta daude zuretzat." } },
@@ -23817,6 +24384,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Zablokovat uživatele" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Bloker bruger" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αποκλεισμός χρήστη" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Bloquear usuario" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Bloquear usuario" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Blokeeri kasutaja" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Blokeatu erabiltzailea" } },
@@ -23863,6 +24431,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Chcete-li nahlásit nevhodný obsah, kontaktujte" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Anmeld anstødeligt indhold ved at kontakte" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Για να αναφέρετε ακατάλληλο περιεχόμενο, επικοινωνήστε με" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Para denunciar contenido inapropiado, comunícate con" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Para denunciar contenido inapropiado, comunícate con" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Sobimatust sisust teata aadressil" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Eduki desegokia salatzeko, jarri harremanetan honekin:" } },
@@ -23909,6 +24478,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Tento obsah není povolen. Odstraňte nevhodné výrazy a zkuste to znovu." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Dette indhold er ikke tilladt. Fjern det anstødelige sprog, og prøv igen." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αυτό το περιεχόμενο δεν επιτρέπεται. Αφαιρέστε την ακατάλληλη γλώσσα και δοκιμάστε ξανά." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Este contenido no está permitido. Elimina el lenguaje inapropiado e inténtalo de nuevo." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Este contenido no está permitido. Elimina el lenguaje inapropiado e inténtalo de nuevo." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "See sisu pole lubatud. Eemalda sobimatu sõnakasutus ja proovi uuesti." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Eduki hau ez dago baimenduta. Kendu hizkera desegokia eta saiatu berriro." } },
@@ -23955,6 +24525,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Obtěžování" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Chikane" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Παρενόχληση" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Acoso" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Acoso" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Ahistamine" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Jazarpena" } },
@@ -24001,6 +24572,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Nenávist" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Had" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Μίσος" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Odio" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Odio" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Vihkamine" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Gorrotoa" } },
@@ -24047,6 +24619,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Jiné" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Andet" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Άλλο" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Otro" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Otro" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Muu" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Bestelakoa" } },
@@ -24093,6 +24666,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Sexuální obsah" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Seksuelt indhold" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Σεξουαλικό περιεχόμενο" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Contenido sexual" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Contenido sexual" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Seksuaalne sisu" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Eduki sexuala" } },
@@ -24139,6 +24713,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Spama" } },
@@ -24185,6 +24760,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Násilí" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Vold" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Βία" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Violencia" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Violencia" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Vägivald" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Indarkeria" } },
@@ -24231,6 +24807,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Nahlásit" } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Rapportér" } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Αναφορά" } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Denunciar" } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Denunciar" } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Teata" } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Salatu" } },
@@ -24277,6 +24854,7 @@
         "cs": { "stringUnit": { "state": "needs_review", "value": "Děkujeme. Toto nahlášení zkontrolujeme." } },
         "da": { "stringUnit": { "state": "needs_review", "value": "Tak. Vi gennemgår denne anmeldelse." } },
         "el": { "stringUnit": { "state": "needs_review", "value": "Ευχαριστούμε. Θα εξετάσουμε αυτή την αναφορά." } },
+        "es-419": { "stringUnit": { "state": "needs_review", "value": "Gracias. Revisaremos esta denuncia." } },
         "es-US": { "stringUnit": { "state": "needs_review", "value": "Gracias. Revisaremos esta denuncia." } },
         "et": { "stringUnit": { "state": "needs_review", "value": "Aitäh. Vaatame selle teate üle." } },
         "eu": { "stringUnit": { "state": "needs_review", "value": "Eskerrik asko. Salaketa hau berrikusiko dugu." } },

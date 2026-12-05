@@ -788,32 +788,33 @@ returns `Double?`, and force-unwrapping one will crash on a row you will meet in
 
 FeedbackKit uses String Catalogs for localization. All user-facing strings can be customized or translated.
 
-The SDK ships every string in 40 languages:
+The SDK ships every string in 41 languages:
 
 | Language | Code | Language | Code |
 |----------|------|----------|------|
-| Arabic | `ar` | Italian | `it` |
-| Basque | `eu` | Japanese | `ja` |
-| Bulgarian | `bg` | Korean | `ko` |
-| Catalan | `ca` | Latvian | `lv` |
-| Chinese, Simplified | `zh-Hans` | Lithuanian | `lt` |
-| Chinese, Traditional | `zh-Hant` | Maltese | `mt` |
-| Croatian | `hr` | Norwegian Bokmål | `nb` |
-| Czech | `cs` | Polish | `pl` |
-| Danish | `da` | Portuguese (Brazil) | `pt-BR` |
-| Dutch | `nl` | Portuguese (Portugal) | `pt-PT` |
-| English | `en` | Romanian | `ro` |
-| Estonian | `et` | Russian | `ru` |
-| Finnish | `fi` | Slovak | `sk` |
-| French | `fr` | Slovenian | `sl` |
-| French (Canada) | `fr-CA` | Spanish | `es` |
+| Arabic | `ar` | Japanese | `ja` |
+| Basque | `eu` | Korean | `ko` |
+| Bulgarian | `bg` | Latvian | `lv` |
+| Catalan | `ca` | Lithuanian | `lt` |
+| Chinese, Simplified | `zh-Hans` | Maltese | `mt` |
+| Chinese, Traditional | `zh-Hant` | Norwegian Bokmål | `nb` |
+| Croatian | `hr` | Polish | `pl` |
+| Czech | `cs` | Portuguese (Brazil) | `pt-BR` |
+| Danish | `da` | Portuguese (Portugal) | `pt-PT` |
+| Dutch | `nl` | Romanian | `ro` |
+| English | `en` | Russian | `ru` |
+| Estonian | `et` | Slovak | `sk` |
+| Finnish | `fi` | Slovenian | `sl` |
+| French | `fr` | Spanish | `es` |
+| French (Canada) | `fr-CA` | Spanish (Latin America) | `es-419` |
 | Galician | `gl` | Spanish (United States) | `es-US` |
 | German | `de` | Swedish | `sv` |
 | Greek | `el` | Turkish | `tr` |
 | Hungarian | `hu` | Ukrainian | `uk` |
 | Irish | `ga` | Vietnamese | `vi` |
+| Italian | `it` |  |  |
 
-2.3.0 shipped eleven of them: `ar`, `de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, `pt-BR`, `ru` and `zh-Hans`. The other 29 are new in 2.3.1. iOS and macOS show the SDK's strings in the language the app runs in, so an app sees a language only if the app itself is localized into it.
+2.3.0 shipped eleven of them: `ar`, `de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, `pt-BR`, `ru` and `zh-Hans`. 2.3.1 added 29 more, and 2.3.2 added `es-419`. `es-419` has the same text as `es-US`. iOS sends Spanish speakers in Mexico, Argentina, Colombia and the rest of Latin America to `es-419` and never to `es-US`, so before 2.3.2 they saw the Spain Spanish of `es`. iOS and macOS show the SDK's strings in the language the app runs in, so an app sees a language only if the app itself is localized into it.
 
 To override SDK strings in your app:
 

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.2] - 2026-12-05
+
+### Added
+
+- **Latin American Spanish (`es-419`).** Every string has the same text as Spanish (United States), `es-US`, including plurals. iOS resolves es-MX, es-AR, es-CO and the other Latin American regions to `es-419` and never to `es-US`, so until now those users saw Spain Spanish (`es`). The SDK now ships 41 languages. No API changes.
+
 ## [2.3.1] - 2026-12-05
 
 ### Added
