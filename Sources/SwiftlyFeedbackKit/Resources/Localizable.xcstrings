@@ -22,6 +22,12 @@
             "value": "Comentarios"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakemelding"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -109,6 +115,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aínda non hai comentarios"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen tilbakemeldinger ennå"
           }
         },
         "en": {
@@ -200,6 +212,12 @@
             "value": "Sé o primeiro en compartir as túas ideas!"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bli den første til å dele tankene dine!"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -289,6 +307,12 @@
             "value": "Enviar comentario"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send tilbakemelding"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -376,6 +400,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aínda non hai comentarios"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen kommentarer ennå"
           }
         },
         "en": {
@@ -468,6 +498,12 @@
             "value": "Sé o primeiro en compartir a túa opinión."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bli den første til å dele tankene dine."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -505,6 +541,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Engadir un comentario..."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til en kommentar …"
           }
         },
         "en": {
@@ -596,6 +638,12 @@
             "value": "Enviado %@"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sendt inn %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -683,6 +731,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Título"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tittel"
           }
         },
         "en": {
@@ -774,6 +828,12 @@
             "value": "Resumo breve do teu comentario"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kort sammendrag av tilbakemeldingen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -861,6 +921,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Descrición"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beskrivelse"
           }
         },
         "en": {
@@ -952,6 +1018,12 @@
             "value": "Categoría"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kategori"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1039,6 +1111,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Correo electrónico (opcional)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-post (valgfritt)"
           }
         },
         "en": {
@@ -1130,6 +1208,12 @@
             "value": "Para preguntas de seguimento"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For oppfølgingsspørsmål"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1217,6 +1301,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Opcional - para preguntas de seguimento"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valgfritt – for oppfølgingsspørsmål"
           }
         },
         "en": {
@@ -1309,6 +1399,12 @@
             "value": "Engade unha descrición para enviar o teu comentario."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til en beskrivelse for å sende tilbakemeldingen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1349,6 +1445,12 @@
             "value": "Engade un título para enviar o teu comentario."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til en tittel for å sende tilbakemeldingen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1386,6 +1488,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancelar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avbryt"
           }
         },
         "en": {
@@ -1477,6 +1585,12 @@
             "value": "Enviar"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1564,6 +1678,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Votar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stem"
           }
         },
         "en": {
@@ -1655,6 +1775,12 @@
             "value": "Votado"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stemt"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1742,6 +1868,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Actualizar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppdater"
           }
         },
         "en": {
@@ -1834,6 +1966,12 @@
             "value": "Compartir"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Del"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1871,6 +2009,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ordenar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorter"
           }
         },
         "en": {
@@ -1963,6 +2107,12 @@
             "value": "Ordenar e filtrar"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorter og filtrer"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2000,6 +2150,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Estado"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
           }
         },
         "en": {
@@ -2092,6 +2248,12 @@
             "value": "Mostrar orixinal"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis original"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2132,6 +2294,12 @@
             "value": "Mostrar tradución"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vis oversettelse"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2170,6 +2338,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Idioma do dispositivo"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhetens språk"
           }
         },
         "en": {
@@ -2262,6 +2436,12 @@
             "value": "Traducir a"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oversett til"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2352,6 +2532,12 @@
             "value": "Traducido do %@"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oversatt fra %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2387,6 +2573,12 @@
           }
         },
         "gl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ → %2$@"
+          }
+        },
+        "nb": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ → %2$@"
@@ -2481,6 +2673,12 @@
             "value": "Todos"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2571,6 +2769,12 @@
             "value": "Borrar busca"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tøm søk"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2609,6 +2813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ningún comentario coincide coa túa busca."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen tilbakemeldinger samsvarer med søket."
           }
         },
         "en": {
@@ -2651,6 +2861,12 @@
             "value": "Sen resultados"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen resultater"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2691,6 +2907,12 @@
             "value": "Buscar comentarios"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Søk i tilbakemeldinger"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2728,6 +2950,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Votos"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stemmer"
           }
         },
         "en": {
@@ -2819,6 +3047,12 @@
             "value": "Máis recentes"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyeste"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2906,6 +3140,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Máis antigos"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eldste"
           }
         },
         "en": {
@@ -2997,6 +3237,12 @@
             "value": "Comentarios"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kommentarer"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3069,6 +3315,12 @@
       "comment": "Byline on a comment written by an admin who is not the current person. Contrasts with Me and User.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Admin"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Administrador" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Administratzailea" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Administrador" } },
@@ -3089,6 +3341,12 @@
       "comment": "Context-menu and VoiceOver action that copies a comment's text to the clipboard.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopier"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Copia" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Kopiatu" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Copiar" } },
@@ -3109,6 +3367,12 @@
       "comment": "Byline on a comment written by the current person. Contrasts with Admin and User.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meg"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Jo" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Ni" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Eu" } },
@@ -3144,6 +3408,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Equipo"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Team"
           }
         },
         "en": {
@@ -3235,6 +3505,12 @@
             "value": "Usuario"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bruker"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3322,6 +3598,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pendente"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Venter"
           }
         },
         "en": {
@@ -3413,6 +3695,12 @@
             "value": "Aprobado"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Godkjent"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3502,6 +3790,12 @@
             "value": "En curso"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pågår"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3586,6 +3880,12 @@
           }
         },
         "gl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TestFlight"
+          }
+        },
+        "nb": {
           "stringUnit": {
             "state": "translated",
             "value": "TestFlight"
@@ -3680,6 +3980,12 @@
             "value": "Completado"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fullført"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3767,6 +4073,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rexeitado"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvist"
           }
         },
         "en": {
@@ -3858,6 +4170,12 @@
             "value": "Motivo do rexeitamento"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Årsak til avvisning"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3945,6 +4263,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Solicitude de función"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funksjonsønske"
           }
         },
         "en": {
@@ -4036,6 +4360,12 @@
             "value": "Informe de erro"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feilrapport"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4123,6 +4453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mellora"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forbedring"
           }
         },
         "en": {
@@ -4214,6 +4550,12 @@
             "value": "Outro"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annet"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4301,6 +4643,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erro"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feil"
           }
         },
         "en": {
@@ -4392,6 +4740,12 @@
             "value": "Aceptar"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4479,6 +4833,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Produciuse un erro"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det oppsto en feil"
           }
         },
         "en": {
@@ -4570,6 +4930,12 @@
             "value": "Envío desactivado"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innsending deaktivert"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4657,6 +5023,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "O envío de comentarios non está dispoñible. Aínda podes votar os comentarios existentes."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innsending av tilbakemeldinger er ikke tilgjengelig. Du kan fortsatt stemme på eksisterende tilbakemeldinger."
           }
         },
         "en": {
@@ -4780,6 +5152,24 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "%lld comentarios"
+                }
+              }
+            }
+          }
+        },
+        "nb": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld kommentar"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld kommentarer"
                 }
               }
             }
@@ -5024,6 +5414,12 @@
             "value": "Erro de configuración"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konfigurasjonsfeil"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5113,6 +5509,12 @@
             "value": "O sistema de comentarios non está configurado correctamente. Contacta cos desenvolvedores da app para obter axuda."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tilbakemeldingssystemet er ikke riktig konfigurert. Kontakt apputviklerne for å få hjelp."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5200,6 +5602,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Este proxecto alcanzou o seu límite de comentarios. Contacta co propietario do proxecto para ampliar o plan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette prosjektet har nådd grensen for tilbakemeldinger. Kontakt prosjekteieren for å oppgradere."
           }
         },
         "en": {
@@ -5292,6 +5700,12 @@
             "value": "Solicitude incorrecta"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ugyldig forespørsel"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5330,6 +5744,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Conflito: o recurso xa existe"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konflikt – ressursen finnes allerede"
           }
         },
         "en": {
@@ -5372,6 +5792,12 @@
             "value": "Erro ao descodificar a resposta: %@"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke tolke svaret: %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5410,6 +5836,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Non tes permiso para facer iso"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du har ikke tillatelse til å gjøre det"
           }
         },
         "en": {
@@ -5452,6 +5884,12 @@
             "value": "Resposta non válida do servidor"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ugyldig svar fra serveren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5490,6 +5928,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Non se puideron cargar os comentarios"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kunne ikke laste inn tilbakemeldinger"
           }
         },
         "en": {
@@ -5532,6 +5976,12 @@
             "value": "Esa métrica non está dispoñible cunha clave de API"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Den måleverdien er ikke tilgjengelig med en API-nøkkel"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5570,6 +6020,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erro de rede: %@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nettverksfeil: %@"
           }
         },
         "en": {
@@ -5612,6 +6068,12 @@
             "value": "Non se atopou o recurso"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ikke ressursen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5650,6 +6112,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Demasiadas solicitudes. Téntao de novo en breve"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For mange forespørsler. Prøv igjen om litt"
           }
         },
         "en": {
@@ -5692,6 +6160,12 @@
             "value": "Tentar de novo"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prøv igjen"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5730,6 +6204,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Erro do servidor (código de estado: %lld)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serverfeil (statuskode: %lld)"
           }
         },
         "en": {
@@ -5772,6 +6252,12 @@
             "value": "Eses datos só están dispoñibles nun plan de pagamento"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disse dataene er bare tilgjengelige med en betalt plan"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5812,6 +6298,12 @@
             "value": "Clave de API non válida ou acceso non autorizado"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ugyldig API-nøkkel eller uautorisert tilgang"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5849,6 +6341,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Votar este comentario"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stem på denne tilbakemeldingen"
           }
         },
         "en": {
@@ -5940,6 +6438,12 @@
             "value": "Correo electrónico (opcional)"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-post (valgfritt)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6027,6 +6531,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "nome@exemplo.com"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "din@epost.no"
           }
         },
         "en": {
@@ -6118,6 +6628,12 @@
             "value": "Indica o teu correo para recibir actualizacións de estado deste comentario."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppgi e-postadressen din for å få statusoppdateringer om denne tilbakemeldingen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6205,6 +6721,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Avisarme dos cambios de estado"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varsle meg om statusendringer"
           }
         },
         "en": {
@@ -6296,6 +6818,12 @@
             "value": "Recibe un correo cando este comentario se aprobe, estea en curso ou se complete."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Få en e-post når denne tilbakemeldingen er godkjent, under arbeid eller fullført."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6383,6 +6911,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Omitir"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hopp over"
           }
         },
         "en": {
@@ -6474,6 +7008,12 @@
             "value": "Votar"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stem"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6561,6 +7101,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Subscribirse á lista de correo"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abonner på e-postlisten"
           }
         },
         "en": {
@@ -6652,6 +7198,12 @@
             "value": "Correos operativos (actualizacións de estado, conta)"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tjeneste-e-post (statusoppdateringer, konto)"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6739,6 +7291,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Correos de márketing (boletíns, promocións)"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Markedsførings-e-post (nyhetsbrev, kampanjer)"
           }
         },
         "en": {
@@ -6867,6 +7425,24 @@
             }
           }
         },
+        "nb": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld stemme"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld stemmer"
+                }
+              }
+            }
+          }
+        },
         "en": {
           "variations": {
             "plural": {
@@ -6933,6 +7509,12 @@
     "accessibility.status": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status: %@"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Estat: %@" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Egoera: %@" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Estado: %@" } },
@@ -6952,6 +7534,12 @@
     "accessibility.category": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kategori: %@"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Categoria: %@" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Kategoria: %@" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Categoría: %@" } },
@@ -7026,6 +7614,24 @@
             }
           }
         },
+        "nb": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld kommentar"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld kommentarer"
+                }
+              }
+            }
+          }
+        },
         "en": {
           "variations": {
             "plural": {
@@ -7092,6 +7698,12 @@
     "accessibility.rejectionReason": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Årsak til avvisning: %@"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Motiu del rebuig: %@" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Baztertzeko arrazoia: %@" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Motivo do rexeitamento: %@" } },
@@ -7111,6 +7723,12 @@
     "accessibility.vote.hint": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dobbelttrykk for å stemme"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per votar" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz bozkatzeko" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para votar" } },
@@ -7130,6 +7748,12 @@
     "accessibility.unvote.hint": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dobbelttrykk for å fjerne stemmen din"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per treure el teu vot" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz zure botoa kentzeko" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para quitar o teu voto" } },
@@ -7166,6 +7790,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Subscribe este enderezo electrónico ás novidades do produto e aos correos promocionais."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melder denne e-postadressen på produktnyheter og markedsførings-e-post."
           }
         },
         "en": {
@@ -7208,6 +7838,12 @@
             "value": "Subscribe este enderezo electrónico aos correos de servizo e da conta."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Melder denne e-postadressen på e-post om tjenesten og kontoen."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7248,6 +7884,12 @@
             "value": "Require un enderezo electrónico. Envía un correo cando cambie o estado deste comentario."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Krever en e-postadresse. Sender en e-post når statusen for denne tilbakemeldingen endres."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7269,6 +7911,12 @@
     "accessibility.voting.closed": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avstemningen er stengt"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "La votació està tancada" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Bozketa itxita dago" } },
         "gl": { "stringUnit": { "state": "translated", "value": "A votación está pechada" } },
@@ -7288,6 +7936,12 @@
     "accessibility.voted": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stemt"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Votat" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Bozkatuta" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Votado" } },
@@ -7307,6 +7961,12 @@
     "accessibility.notVoted": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ikke stemt"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "No votat" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Bozkatu gabe" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Non votado" } },
@@ -7326,6 +7986,12 @@
     "accessibility.viewDetails": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dobbelttrykk for å vise detaljer"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per veure'n els detalls" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz xehetasunak ikusteko" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para ver os detalles" } },
@@ -7345,6 +8011,12 @@
     "accessibility.loading.feedback": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laster inn tilbakemeldinger"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "S'estan carregant els comentaris" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Iritziak kargatzen" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Cargando comentarios" } },
@@ -7364,6 +8036,12 @@
     "accessibility.loading.comments": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laster inn kommentarer"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "S'estan carregant els comentaris" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Iruzkinak kargatzen" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Cargando comentarios" } },
@@ -7402,6 +8080,12 @@
             "value": "Actualizando comentarios…"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppdaterer tilbakemeldinger …"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7423,6 +8107,12 @@
     "accessibility.addComment": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legg til en kommentar"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Afegeix un comentari" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Gehitu iruzkin bat" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Engadir un comentario" } },
@@ -7442,6 +8132,12 @@
     "accessibility.postComment": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publiser kommentar"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Publica el comentari" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Argitaratu iruzkina" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Publicar comentario" } },
@@ -7461,6 +8157,12 @@
     "accessibility.form.required": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obligatorisk"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Obligatori" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Nahitaezkoa" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Obrigatorio" } },
@@ -7480,6 +8182,12 @@
     "accessibility.form.optional": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valgfritt"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Opcional" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Aukerakoa" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Opcional" } },
@@ -7499,6 +8207,12 @@
     "accessibility.form.description.hint": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obligatorisk. Beskriv tilbakemeldingen din i detalj"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Obligatori. Descriu el teu comentari amb detall" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Nahitaezkoa. Deskribatu zure iritzia xehetasunez" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Obrigatorio. Describe o teu comentario en detalle" } },
@@ -7518,6 +8232,12 @@
     "accessibility.submit.hint": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dobbelttrykk for å sende inn tilbakemeldingen"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per enviar el comentari" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz iritzia bidaltzeko" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para enviar o comentario" } },
@@ -7537,6 +8257,12 @@
     "accessibility.submit.disabled.hint": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fyll ut de obligatoriske feltene for å sende inn"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Omple els camps obligatoris per enviar" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Bete nahitaezko eremuak bidaltzeko" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Enche os campos obrigatorios para enviar" } },
@@ -7556,6 +8282,12 @@
     "accessibility.submitting": {
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sender inn tilbakemelding"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "S'està enviant el comentari" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Iritzia bidaltzen" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Enviando comentario" } },
@@ -7592,6 +8324,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alterna entre o texto traducido e o orixinal."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bytter mellom den oversatte teksten og originalen."
           }
         },
         "en": {
@@ -7632,6 +8370,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Traducido do %1$@ ao %2$@"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oversatt fra %1$@ til %2$@"
           }
         },
         "en": {
@@ -7724,6 +8468,12 @@
             "value": "Ordenar por"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorter etter"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7812,6 +8562,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Filtrar"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter"
           }
         },
         "en": {
@@ -7904,6 +8660,12 @@
             "value": "Categoría"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kategori"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7992,6 +8754,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Todos os estados"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle statuser"
           }
         },
         "en": {
@@ -8084,6 +8852,12 @@
             "value": "Todas as categorías"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle kategorier"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8172,6 +8946,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Borrar filtros"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern filtre"
           }
         },
         "en": {
@@ -8264,6 +9044,12 @@
             "value": "Solicitudes de función"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Funksjonsønsker"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8352,6 +9138,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Informes de erro"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feilrapporter"
           }
         },
         "en": {
@@ -8444,6 +9236,12 @@
             "value": "Melloras"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forbedringer"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8532,6 +9330,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Outros"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annet"
           }
         },
         "en": {
@@ -8624,6 +9428,12 @@
             "value": "Filtrado por %@"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrert etter %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8709,6 +9519,12 @@
           }
         },
         "gl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "nb": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ · %2$@"
@@ -8804,6 +9620,12 @@
             "value": "Borrar"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8892,6 +9714,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Non hai solicitudes coincidentes"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen treff"
           }
         },
         "en": {
@@ -8984,6 +9812,12 @@
             "value": "Ningunha solicitude coincide cos filtros seleccionados."
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen forespørsler samsvarer med de valgte filtrene."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9074,6 +9908,12 @@
             "value": "Filtrado por %@"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrert etter %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9159,6 +9999,12 @@
           }
         },
         "gl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@"
+          }
+        },
+        "nb": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@, %2$@"
@@ -9254,6 +10100,12 @@
             "value": "Borrar filtros"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern filtre"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9344,6 +10196,12 @@
             "value": "Xa votaches. Os votos non se poden quitar"
           }
         },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du har stemt. Stemmer kan ikke fjernes"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9416,6 +10274,12 @@
       "comment": "Accessible name of the report and block menu (icon-only).",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Innholdshandlinger"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Accions de contingut" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Edukiaren ekintzak" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Accións de contido" } },
@@ -9436,6 +10300,12 @@
       "comment": "Acknowledgement after the reader blocks another user. Their content is hidden only for this reader.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Denne personen er blokkert. Innleggene og kommentarene deres er skjult for deg."
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Aquesta persona està bloquejada. Les seves publicacions i comentaris s'amaguen per a tu." } },
         "eu": { "stringUnit": { "state": "translated", "value": "Pertsona hau blokeatuta dago. Haren argitalpenak eta iruzkinak ezkutatuta daude zuretzat." } },
         "gl": { "stringUnit": { "state": "translated", "value": "Esta persoa está bloqueada. As súas publicacións e comentarios ocúltanse para ti." } },
@@ -9456,6 +10326,12 @@
       "comment": "Menu action that hides another person's posts and comments from this reader.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blokker bruker"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Bloqueja l'usuari" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Blokeatu erabiltzailea" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Bloquear usuario" } },
@@ -9476,6 +10352,12 @@
       "comment": "Footer on the feedback board, followed by the contact email for reporting objectionable content.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For å rapportere støtende innhold, kontakt"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Per denunciar contingut inapropiat, contacta amb" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Eduki desegokia salatzeko, idatzi hona:" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Para denunciar contido inapropiado, contacta con" } },
@@ -9496,6 +10378,12 @@
       "comment": "Shown when the server refuses a post or comment that contains objectionable language.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dette innholdet er ikke tillatt. Fjern det støtende språket, og prøv igjen."
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Aquest contingut no està permès. Treu el llenguatge inapropiat i torna-ho a provar." } },
         "eu": { "stringUnit": { "state": "translated", "value": "Eduki hau ez dago baimenduta. Kendu hizkera desegokia eta saiatu berriro." } },
         "gl": { "stringUnit": { "state": "translated", "value": "Este contido non está permitido. Quita a linguaxe inapropiada e téntao de novo." } },
@@ -9516,6 +10404,12 @@
       "comment": "Report reason: harassment.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trakassering"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Assetjament" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Jazarpena" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Acoso" } },
@@ -9536,6 +10430,12 @@
       "comment": "Report reason: hate.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hat"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Odi" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Gorrotoa" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Odio" } },
@@ -9556,6 +10456,12 @@
       "comment": "Report reason: other.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annet"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Altres" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Bestelakoa" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Outro" } },
@@ -9576,6 +10482,12 @@
       "comment": "Report reason: sexual content.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seksuelt innhold"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Contingut sexual" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Sexu-edukia" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Contido sexual" } },
@@ -9596,6 +10508,12 @@
       "comment": "Report reason: spam.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spam"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Contingut brossa" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Spama" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Spam" } },
@@ -9616,6 +10534,12 @@
       "comment": "Report reason: violence.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vold"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Violència" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Indarkeria" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Violencia" } },
@@ -9636,6 +10560,12 @@
       "comment": "Menu action that reports a feedback post or comment.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapporter"
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Denuncia" } },
         "eu": { "stringUnit": { "state": "translated", "value": "Salatu" } },
         "gl": { "stringUnit": { "state": "translated", "value": "Denunciar" } },
@@ -9656,6 +10586,12 @@
       "comment": "Acknowledgement after a content report is stored.",
       "extractionState": "manual",
       "localizations": {
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takk. Vi går gjennom denne rapporten."
+          }
+        },
         "ca": { "stringUnit": { "state": "translated", "value": "Gràcies. Revisarem aquesta denúncia." } },
         "eu": { "stringUnit": { "state": "translated", "value": "Eskerrik asko. Salaketa hau berrikusiko dugu." } },
         "gl": { "stringUnit": { "state": "translated", "value": "Grazas. Revisaremos esta denuncia." } },
