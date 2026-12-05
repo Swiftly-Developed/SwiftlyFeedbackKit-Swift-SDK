@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.3] - 2026-12-05
+
+### Changed
+
+- **Every translation is reviewed.** All 5,212 strings that were still marked `needs_review`, across 40 languages, were checked for meaning, Apple's platform terms, one term per concept, placeholders, plural forms, register and length, and are now marked `translated`. 347 of them changed wording. Examples: Turkish now addresses the user formally, as iOS does; Catalan and Lithuanian use one term per concept; Russian and Polish no longer put a language name in the wrong grammatical case; and Arabic plural forms now always show the count. `es-419` is still an exact copy of `es-US`. The full record, with every change and each language's open questions, is in [`docs/translations-review-2026-12-05.md`](docs/translations-review-2026-12-05.md). No API changes.
+
+### Fixed
+
+- The Simplified Chinese list title read 反馦 instead of 反馈 (feedback). Two Korean strings had typos: the empty list's description (첨 → 첫) and the rejection reason title (거b → 거부).
+
+## [2.3.2] - 2026-12-05
+
+### Added
+
+- **Latin American Spanish (`es-419`).** Every string has the same text as Spanish (United States), `es-US`, including plurals. iOS resolves es-MX, es-AR, es-CO and the other Latin American regions to `es-419` and never to `es-US`, so until now those users saw Spain Spanish (`es`). The SDK now ships 41 languages. No API changes.
+
 ## [2.3.1] - 2026-12-05
 
 ### Added
