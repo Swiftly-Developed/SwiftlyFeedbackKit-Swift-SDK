@@ -1,11 +1,11 @@
 import Testing
 
 /// `FEEDBACK01` §12.3 — every key the Showcase list and the Sort & Filter menu add is present,
-/// non-empty, in all eleven locales; format keys keep their placeholders.
+/// non-empty, in every shipped locale; format keys keep their placeholders.
 @Suite("Feedback list catalog")
 struct FeedbackListCatalogTests {
 
-    static let locales: Set<String> = ["en", "ar", "de", "es", "fr", "it", "ja", "ko", "pt-BR", "ru", "zh-Hans"]
+    static let locales: Set<String> = CatalogLocaleCoverageTests.allLocales
 
     static let plainKeys = [
         "menu.sortBy",
@@ -33,7 +33,7 @@ struct FeedbackListCatalogTests {
         ("accessibility.filter.join", ["%1$@", "%2$@"]),
     ]
 
-    @Test("Every new plain key has a non-empty value in all eleven locales", arguments: FeedbackListCatalogTests.plainKeys)
+    @Test("Every new plain key has a non-empty value in every shipped locale", arguments: FeedbackListCatalogTests.plainKeys)
     func plainKeyIsComplete(_ key: String) throws {
         let values = try StringCatalogReader.allValues(for: key)
         #expect(Set(values.keys) == Self.locales, "\(key) locales: \(values.keys.sorted())")
@@ -42,7 +42,7 @@ struct FeedbackListCatalogTests {
         }
     }
 
-    @Test("Every new format key keeps its placeholders in all eleven locales", arguments: FeedbackListCatalogTests.formatKeys)
+    @Test("Every new format key keeps its placeholders in every shipped locale", arguments: FeedbackListCatalogTests.formatKeys)
     func formatKeyKeepsPlaceholders(_ row: (key: String, placeholders: [String])) throws {
         let values = try StringCatalogReader.allValues(for: row.key)
         #expect(Set(values.keys) == Self.locales, "\(row.key) locales: \(values.keys.sorted())")
