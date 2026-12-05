@@ -14,9 +14,9 @@ struct CatalogLocaleCoverageTests {
         "en", "ar", "de", "es", "fr", "it", "ja", "ko", "pt-BR", "ru", "zh-Hans",
     ]
 
-    /// The 29 locales added in 2.3.1.
+    /// The 29 locales added in 2.3.1, and `es-419` added in 2.3.2.
     static let addedLocales: [String] = [
-        "bg", "ca", "cs", "da", "el", "es-US", "et", "eu", "fi", "fr-CA", "ga", "gl", "hr", "hu",
+        "bg", "ca", "cs", "da", "el", "es-419", "es-US", "et", "eu", "fi", "fr-CA", "ga", "gl", "hr", "hu",
         "lt", "lv", "mt", "nb", "nl", "pl", "pt-PT", "ro", "sk", "sl", "sv", "tr", "uk", "vi",
         "zh-Hant",
     ]
@@ -27,7 +27,7 @@ struct CatalogLocaleCoverageTests {
     /// entry must provide at least these, plus `other`.
     static let requiredPluralCategories: [String: Set<String>] = [
         "bg": ["one"], "ca": ["one"], "cs": ["one", "few"], "da": ["one"], "el": ["one"],
-        "es-US": ["one"], "et": ["one"], "eu": ["one"], "fi": ["one"], "fr-CA": ["one"],
+        "es-419": ["one"], "es-US": ["one"], "et": ["one"], "eu": ["one"], "fi": ["one"], "fr-CA": ["one"],
         "ga": ["one", "two", "few", "many"], "gl": ["one"], "hr": ["one", "few"], "hu": ["one"],
         "lt": ["one", "few"], "lv": ["zero", "one"], "mt": ["one", "two", "few", "many"],
         "nb": ["one"], "nl": ["one"], "pl": ["one", "few", "many"], "pt-PT": ["one"],
@@ -97,7 +97,7 @@ struct CatalogLocaleCoverageTests {
         #expect(try Self.loadEntries().count >= 150)
     }
 
-    @Test("Every key has a non-empty value in all forty locales", arguments: CatalogLocaleCoverageTests.entries)
+    @Test("Every key has a non-empty value in every shipped locale", arguments: CatalogLocaleCoverageTests.entries)
     func everyLocaleIsPresent(_ entry: Entry) {
         let missing = Self.allLocales.subtracting(entry.localizations.keys).sorted()
         #expect(missing.isEmpty, "\(entry.key) is missing \(missing)")
@@ -134,6 +134,21 @@ struct CatalogLocaleCoverageTests {
             let missing = required.subtracting(forms.keys).sorted()
             #expect(missing.isEmpty, "\(entry.key) in \(locale) lacks plural forms \(missing)")
         }
+    }
+
+    /// iOS resolves es-MX, es-AR, es-CO and the other Latin American regions to `es-419`, never
+    /// to `es-US`. Without an `es-419` row those users fell back to `es`, which is Spain Spanish.
+    /// `es-419` is a copy of `es-US`: same text, same plural forms, same review state.
+    @Test("es-419 is the es-US text, entry for entry", arguments: CatalogLocaleCoverageTests.entries)
+    func latinAmericanSpanishMatchesUSSpanish(_ entry: Entry) throws {
+        let data = try Data(contentsOf: StringCatalogReader.catalogURL)
+        let root = try #require(try JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let strings = try #require(root["strings"] as? [String: Any])
+        let row = try #require(strings[entry.key] as? [String: Any])
+        let localizations = try #require(row["localizations"] as? [String: Any])
+        let unitedStates = try #require(localizations["es-US"] as? NSDictionary, "\(entry.key) has no es-US")
+        let latinAmerica = try #require(localizations["es-419"] as? NSDictionary, "\(entry.key) has no es-419")
+        #expect(latinAmerica == unitedStates, "\(entry.key): es-419 \(latinAmerica) differs from es-US \(unitedStates)")
     }
 
     @Test("Every added plural form keeps the count")
