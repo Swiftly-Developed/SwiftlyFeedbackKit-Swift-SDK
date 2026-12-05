@@ -814,7 +814,7 @@ The SDK ships every string in 41 languages:
 | Irish | `ga` | Vietnamese | `vi` |
 | Italian | `it` |  |  |
 
-2.3.0 shipped eleven of them: `ar`, `de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, `pt-BR`, `ru` and `zh-Hans`. 2.3.1 added 29 more, and 2.3.2 added `es-419`. `es-419` has the same text as `es-US`. iOS sends Spanish speakers in Mexico, Argentina, Colombia and the rest of Latin America to `es-419` and never to `es-US`, so before 2.3.2 they saw the Spain Spanish of `es`. iOS and macOS show the SDK's strings in the language the app runs in, so an app sees a language only if the app itself is localized into it.
+2.3.0 shipped eleven of them: `ar`, `de`, `en`, `es`, `fr`, `it`, `ja`, `ko`, `pt-BR`, `ru` and `zh-Hans`. 2.3.1 added 29 more, and 2.3.2 added `es-419`. `es-419` has the same text as `es-US`. iOS sends Spanish speakers in Mexico, Argentina, Colombia and the rest of Latin America to `es-419` and never to `es-US`, so before 2.3.2 they saw the Spain Spanish of `es`. iOS and macOS show the SDK's strings in the language the app runs in, so an app sees a language only if the app itself is localized into it. Since 2.3.3 every string in every language has been reviewed and is marked `translated`; the review is recorded in [`docs/translations-review-2026-12-05.md`](docs/translations-review-2026-12-05.md).
 
 To override SDK strings in your app:
 
