@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.1] - 2026-12-05
+
+### Added
+
+- **29 more languages.** The SDK's String Catalog now also ships Bulgarian, Catalan, Croatian, Czech, Danish, Dutch, Estonian, Basque, Finnish, French (Canada), Galician, Greek, Hungarian, Irish, Latvian, Lithuanian, Maltese, Norwegian Bokmål, Polish, Portuguese (Portugal), Romanian, Slovak, Slovenian, Spanish (United States), Swedish, Traditional Chinese, Turkish, Ukrainian and Vietnamese (`bg`, `ca`, `hr`, `cs`, `da`, `nl`, `et`, `eu`, `fi`, `fr-CA`, `gl`, `el`, `hu`, `ga`, `lv`, `lt`, `mt`, `nb`, `pl`, `pt-PT`, `ro`, `sk`, `sl`, `es-US`, `sv`, `zh-Hant`, `tr`, `uk`, `vi`). Every string is translated, with each language's plural forms. An app that already localizes into one of these languages no longer needs its own copy of the SDK's strings. The eleven existing languages are unchanged. The new translations are marked `needs_review` in the catalog, as the existing ones are.
+
 ## [2.3.0] - 2026-11-03
 
 **Check before you upgrade.** Four changes behave differently with no code change on your side: the one-argument `configure(with:)` now talks to production, a feedback row on iOS and visionOS loses its "⋯" button, the moderation contact moves into the list as its last row, and the Showcase vote count no longer uses tabular digits. Each is described below. Nothing is removed or renamed.
