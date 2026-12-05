@@ -4,24 +4,6 @@
     "feedback.list.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comentaris"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iritziak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comentarios"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -267,24 +249,6 @@
     "feedback.list.empty": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Encara no hi ha comentaris"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oraindik ez dago iritzirik"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aínda non hai comentarios"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -530,24 +494,6 @@
     "feedback.list.empty.description": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sigues el primer a compartir les teves idees!"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Izan zaitez zure ideiak partekatzen lehena!"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sé o primeiro en compartir as túas ideas!"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -793,24 +739,6 @@
     "feedback.submit.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Envia un comentari"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bidali iritzia"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enviar comentario"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1056,24 +984,6 @@
     "feedback.detail.comments.empty": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Encara no hi ha comentaris"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oraindik ez dago iruzkinik"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aínda non hai comentarios"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1320,24 +1230,6 @@
       "comment": "Encouragement shown below the empty-comments title on the feedback detail screen, inviting the user to post the first comment via the composer directly beneath it.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sigues el primer a compartir la teva opinió."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Izan zaitez zure iritzia ematen lehena."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sé o primeiro en compartir a túa opinión."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1388,24 +1280,6 @@
     "feedback.detail.comments.add": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afegeix un comentari..."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gehitu iruzkin bat..."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Engadir un comentario..."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1651,24 +1525,6 @@
     "feedback.detail.submitted": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enviat %@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bidalita: %@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enviado %@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -1914,24 +1770,6 @@
     "feedback.form.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Títol"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Izenburua"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Título"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2177,24 +2015,6 @@
     "feedback.form.title.placeholder": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resum breu del teu comentari"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zure iritziaren laburpen laburra"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resumo breve do teu comentario"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2440,24 +2260,6 @@
     "feedback.form.description": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Descripció"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Deskribapena"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Descrición"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2703,24 +2505,6 @@
     "feedback.form.category": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Categoria"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kategoria"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Categoría"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -2966,24 +2750,6 @@
     "feedback.form.email": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correu electrònic (opcional)"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Helbide elektronikoa (aukerakoa)"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correo electrónico (opcional)"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3229,24 +2995,6 @@
     "feedback.form.email.placeholder": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Per a preguntes de seguiment"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jarraipen-galderetarako"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Para preguntas de seguimento"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3492,24 +3240,6 @@
     "feedback.form.email.footer": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opcional - per a preguntes de seguiment"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aukerakoa - jarraipen-galderetarako"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Opcional - para preguntas de seguimento"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3756,24 +3486,6 @@
       "comment": "Caption under the submit form explaining why the Submit button is disabled: the required description field is still empty. Also read by VoiceOver as the submit button's hint.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afegeix una descripció per enviar el teu comentari."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gehitu deskribapen bat zure iritzia bidaltzeko."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Engade unha descrición para enviar o teu comentario."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3825,24 +3537,6 @@
       "comment": "Caption under the submit form explaining why the Submit button is disabled: the required title field is still empty. Also read by VoiceOver as the submit button's hint.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Afegeix un títol per enviar el teu comentari."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gehitu izenburu bat zure iritzia bidaltzeko."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Engade un título para enviar o teu comentario."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -3893,24 +3587,6 @@
     "button.cancel": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancel·la"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utzi"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cancelar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4156,24 +3832,6 @@
     "button.submit": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Envia"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bidali"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enviar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4419,24 +4077,6 @@
     "button.vote": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vota"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bozkatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4682,24 +4322,6 @@
     "button.voted": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bozkatuta"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -4945,24 +4567,6 @@
     "toolbar.refresh": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Actualitza"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Freskatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Actualizar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5209,24 +4813,6 @@
       "comment": "Accessible name of the detail screen's toolbar share action (icon-only share button); shares the feedback's title and description.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comparteix"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Partekatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Compartir"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5277,24 +4863,6 @@
     "toolbar.sort": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordena"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordenatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordenar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5541,24 +5109,6 @@
       "comment": "Accessible name of the toolbar menu containing both the sort picker and the status filter.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordena i filtra"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordenatu eta iragazi"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordenar e filtrar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5609,24 +5159,6 @@
     "toolbar.status": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Egoera"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5873,24 +5405,6 @@
       "comment": "Button that switches a translated feedback item back to its original-language text.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra l'original"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erakutsi jatorrizkoa"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar orixinal"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -5942,24 +5456,6 @@
       "comment": "Button that switches a feedback item from its original-language text back to the translation.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostra la traducció"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erakutsi itzulpena"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mostrar tradución"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6011,24 +5507,6 @@
       "comment": "First row of the translation-target picker: follow whatever language the device is set to, instead of a fixed choice. This is NOT a language name — do not translate it as one, and do not substitute the name of any particular language.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Idioma del dispositiu"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gailuaren hizkuntza"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Idioma do dispositivo"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6275,24 +5753,6 @@
       "comment": "Label of the translation-target picker, shown as a row inside the feedback list's sort-and-filter menu. Names the language feedback is translated INTO. Its two sibling rows in the same menu are toolbar.sort ('Sort') and toolbar.status ('Status') — keep it about as short.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tradueix a"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Itzulpen-hizkuntza"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Traducir a"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6539,24 +5999,6 @@
       "comment": "Label above the translation toggle. %@ = localized language name (e.g. German).",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Idioma original: %@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jatorrizko hizkuntza: %@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Traducido do %@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6608,24 +6050,6 @@
       "comment": "Visible translation affordance when the reader has chosen a target language other than their device language; the one-argument sibling translation.translatedFrom is kept for the device-language case. %1$@ is the localized SOURCE language name, %2$@ the localized TARGET language name — both are already-translated language names, never codes. KEEP THE ARROW: do not rewrite this as a sentence or add a preposition. That is the whole point of this string — \"Translated from %@\" wants an article or a case ending on the language name in French, German, Russian and Portuguese, which a bare placeholder cannot carry, and an arrow wants none. The spoken form for VoiceOver is a SEPARATE key (accessibility.translation.translatedFromTo) and that one IS a sentence, so inflect there instead. RTL (ar): U+2192 RIGHTWARDS ARROW is bidi-neutral and does NOT mirror automatically — author the Arabic value with U+2190 LEFTWARDS ARROW so it still reads source-then-target in an RTL run. Keep the positional %1$@ / %2$@ specifiers.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ → %2$@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ → %2$@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ → %2$@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -6871,24 +6295,6 @@
     "filter.all": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tots"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Guztiak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todos"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7135,24 +6541,6 @@
       "comment": "Button in the no-results state that clears the active search text and scope tokens.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esborra la cerca"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Garbitu bilaketa"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrar busca"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7204,24 +6592,6 @@
       "comment": "Description in the no-results state when a search matches nothing. Claims only 'no match' — never completeness.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cap comentari coincideix amb la teva cerca."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ez dago zure bilaketarekin bat datorren iritzirik."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ningún comentario coincide coa túa busca."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7273,24 +6643,6 @@
       "comment": "Title of the no-results state shown when a search matches no feedback.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sense resultats"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Emaitzarik ez"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sen resultados"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7342,24 +6694,6 @@
       "comment": "Placeholder prompt inside the feedback list's search field.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cerca comentaris"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bilatu iritziak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Buscar comentarios"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7410,24 +6744,6 @@
     "sort.votes": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vots"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Botoak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votos"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7673,24 +6989,6 @@
     "sort.newest": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Més recents"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Berrienak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Máis recentes"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -7936,24 +7234,6 @@
     "sort.oldest": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Més antics"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zaharrenak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Máis antigos"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8199,24 +7479,6 @@
     "sort.comments": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comentaris"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iruzkinak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Comentarios"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8463,9 +7725,6 @@
       "comment": "Byline on a comment written by an admin who is not the current person. Contrasts with Me and User.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Administrador" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Administratzailea" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Administrador" } },
         "en": { "stringUnit": { "state": "translated", "value": "Admin" } },
         "es": { "stringUnit": { "state": "translated", "value": "Administrador" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Admin" } },
@@ -8512,9 +7771,6 @@
       "comment": "Context-menu and VoiceOver action that copies a comment's text to the clipboard.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Copia" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Kopiatu" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Copiar" } },
         "en": { "stringUnit": { "state": "translated", "value": "Copy" } },
         "es": { "stringUnit": { "state": "translated", "value": "Copiar" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Copier" } },
@@ -8561,9 +7817,6 @@
       "comment": "Byline on a comment written by the current person. Contrasts with Admin and User.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Jo" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Ni" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Eu" } },
         "en": { "stringUnit": { "state": "translated", "value": "Me" } },
         "es": { "stringUnit": { "state": "translated", "value": "Yo" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Moi" } },
@@ -8609,24 +7862,6 @@
     "comment.author.team": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Equip"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Taldea"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Equipo"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -8872,24 +8107,6 @@
     "comment.author.user": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usuari"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erabiltzailea"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Usuario"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9135,24 +8352,6 @@
     "status.pending": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pendent"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zain"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pendente"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9398,24 +8597,6 @@
     "status.approved": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aprovat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Onartuta"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aprobado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9661,24 +8842,6 @@
     "status.inProgress": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En curs"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Abian"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "En curso"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -9924,24 +9087,6 @@
     "status.testflight": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "TestFlight"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "TestFlight"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "TestFlight"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -10187,24 +9332,6 @@
     "status.completed": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Completat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Osatuta"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Completado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -10450,24 +9577,6 @@
     "status.rejected": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rebutjat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baztertuta"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rexeitado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -10713,24 +9822,6 @@
     "rejection.reason.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Motiu del rebuig"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Baztertzeko arrazoia"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Motivo do rexeitamento"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -10976,24 +10067,6 @@
     "category.featureRequest": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sol·licitud de funció"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eginbide-eskaera"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solicitude de función"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -11239,24 +10312,6 @@
     "category.bugReport": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Informe d'error"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Akats-txostena"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Informe de erro"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -11502,24 +10557,6 @@
     "category.improvement": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Millora"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hobekuntza"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mellora"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -11765,24 +10802,6 @@
     "category.other": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Altres"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bestelakoa"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Outro"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -12028,24 +11047,6 @@
     "error.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Error"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Errorea"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erro"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -12291,24 +11292,6 @@
     "error.ok": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "D'acord"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ados"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aceptar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -12554,24 +11537,6 @@
     "error.generic": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "S'ha produït un error"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Errore bat gertatu da"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Produciuse un erro"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -12817,24 +11782,6 @@
     "feedback.submission.disabled.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Enviament desactivat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bidalketa desgaituta"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Envío desactivado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -13080,24 +12027,6 @@
     "feedback.submission.disabled.message": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "L'enviament de comentaris no està disponible. Encara pots votar els comentaris existents."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iritziak bidaltzea ez dago erabilgarri. Lehendik dauden iritziak bozka ditzakezu oraindik."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O envío de comentarios non está dispoñible. Aínda podes votar os comentarios existentes."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -13344,60 +12273,6 @@
       "comment": "Header for the comments section on the feedback detail screen. %lld is the number of comments.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentari"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentaris"
-                }
-              }
-            }
-          }
-        },
-        "eu": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "iruzkin %lld"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld iruzkin"
-                }
-              }
-            }
-          }
-        },
-        "gl": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentario"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentarios"
-                }
-              }
-            }
-          }
-        },
         "en": {
           "variations": {
             "plural": {
@@ -14255,24 +13130,6 @@
     "error.invalidApiKey.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Error de configuració"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Konfigurazio-errorea"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erro de configuración"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -14518,24 +13375,6 @@
     "error.invalidApiKey.message": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "El sistema de comentaris no està configurat correctament. Contacta amb els desenvolupadors de l'app per obtenir ajuda."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iritzien sistema ez dago behar bezala konfiguratuta. Jarri harremanetan aplikazioaren garatzaileekin laguntza jasotzeko."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "O sistema de comentarios non está configurado correctamente. Contacta cos desenvolvedores da app para obter axuda."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -14781,24 +13620,6 @@
     "error.feedbackLimit.message": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aquest projecte ha arribat al límit de comentaris. Contacta amb el propietari del projecte per ampliar el pla."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Proiektu honek iritzien muga jo du. Jarri harremanetan proiektuaren jabearekin plana mailaz igotzeko."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Este proxecto alcanzou o seu límite de comentarios. Contacta co propietario do proxecto para ampliar o plan."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15045,24 +13866,6 @@
       "comment": "Alert message shown when the server rejects a request and supplies no message of its own.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sol·licitud incorrecta"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eskaera okerra"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solicitude incorrecta"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15114,24 +13917,6 @@
       "comment": "Alert message shown when a submission conflicts with a resource that already exists on the server.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conflicte: el recurs ja existeix"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Gatazka: baliabidea lehendik badago"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Conflito: o recurso xa existe"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15183,24 +13968,6 @@
       "comment": "Alert message shown when the server response cannot be decoded. %@ is the underlying error description.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No s'ha pogut descodificar la resposta: %@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ezin izan da erantzuna deskodetu: %@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erro ao descodificar a resposta: %@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15252,24 +14019,6 @@
       "comment": "Alert message shown when the server refuses the request because the caller is not permitted to perform it.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No tens permís per fer això"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ez duzu hori egiteko baimenik"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non tes permiso para facer iso"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15321,24 +14070,6 @@
       "comment": "Alert message shown when the server returns a malformed or unexpected response.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resposta no vàlida del servidor"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zerbitzariaren erantzuna ez da baliozkoa"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Resposta non válida do servidor"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15390,24 +14121,6 @@
       "comment": "Title of the inline error state shown when the feedback list's initial load fails.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No s'han pogut carregar els comentaris"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ezin izan dira iritziak kargatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non se puideron cargar os comentarios"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15459,24 +14172,6 @@
       "comment": "Alert message shown when a requested metric cannot be read with an API key and needs the authenticated project endpoint instead.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aquesta mètrica no està disponible amb una clau d'API"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Metrika hori ez dago erabilgarri API gako batekin"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esa métrica non está dispoñible cunha clave de API"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15528,24 +14223,6 @@
       "comment": "Alert message shown when a network request fails. %@ is the underlying error description.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Error de xarxa: %@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sareko errorea: %@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erro de rede: %@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15597,24 +14274,6 @@
       "comment": "Alert message shown when the requested resource does not exist on the server.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "No s'ha trobat el recurs"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ez da baliabidea aurkitu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non se atopou o recurso"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15666,24 +14325,6 @@
       "comment": "Alert message shown when the server has received too many requests in a short period and is asking the caller to slow down.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Massa sol·licituds. Torna-ho a provar d'aquí a una estona"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eskaera gehiegi. Saiatu berriro laster"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Demasiadas solicitudes. Téntao de novo en breve"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15735,24 +14376,6 @@
       "comment": "Retry button on inline error states (failed load, invalid API key).",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Torna-ho a provar"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saiatu berriro"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tentar de novo"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15804,24 +14427,6 @@
       "comment": "Alert message shown when the server responds with an HTTP error. %lld is the HTTP status code.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Error del servidor (codi d'estat: %lld)"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Zerbitzariaren errorea (egoera-kodea: %lld)"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Erro do servidor (código de estado: %lld)"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15873,24 +14478,6 @@
       "comment": "Alert message shown when the requested data is only available on a paid plan.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Aquestes dades només estan disponibles en un pla de pagament"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Datu horiek ordainpeko plan batean bakarrik daude erabilgarri"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eses datos só están dispoñibles nun plan de pagamento"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -15942,24 +14529,6 @@
       "comment": "Alert message shown when the API key is invalid or access is unauthorized.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clau d'API no vàlida o accés no autoritzat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "API gakoa ez da baliozkoa edo sarbidea ez dago baimenduta"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Clave de API non válida ou acceso non autorizado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -16010,24 +14579,6 @@
     "vote.dialog.title": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vota aquest comentari"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bozkatu iritzi hau"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votar este comentario"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -16273,24 +14824,6 @@
     "vote.dialog.email.header": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correu electrònic (opcional)"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Helbide elektronikoa (aukerakoa)"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correo electrónico (opcional)"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -16536,24 +15069,6 @@
     "vote.dialog.email.placeholder": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "nom@exemple.com"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "izena@adibidea.com"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "nome@exemplo.com"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -16799,24 +15314,6 @@
     "vote.dialog.email.footer": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Indica el teu correu per rebre actualitzacions d'estat d'aquest comentari."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eman zure helbide elektronikoa iritzi honen egoera-eguneratzeak jasotzeko."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Indica o teu correo para recibir actualizacións de estado deste comentario."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -17062,24 +15559,6 @@
     "vote.dialog.notify.toggle": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avisa'm dels canvis d'estat"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jakinarazi egoera-aldaketak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Avisarme dos cambios de estado"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -17325,24 +15804,6 @@
     "vote.dialog.notify.description": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Rep un correu quan aquest comentari s'aprovi, estigui en curs o es completi."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jaso mezu bat iritzi hau onartzen denean, abian jartzen denean edo osatzen denean."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Recibe un correo cando este comentario se aprobe, estea en curso ou se complete."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -17588,24 +16049,6 @@
     "vote.dialog.skip": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Omet"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Saltatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Omitir"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -17851,24 +16294,6 @@
     "vote.dialog.submit": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Vota"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bozkatu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Votar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -18114,24 +16539,6 @@
     "mailingList.optIn": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Subscriu-me a la llista de correu"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Harpidetu posta-zerrendara"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Subscribirse á lista de correo"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -18377,24 +16784,6 @@
     "mailingList.operational": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correus operatius (actualitzacions d'estat, compte)"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Mezu operatiboak (egoera-eguneratzeak, kontua)"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correos operativos (actualizacións de estado, conta)"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -18640,24 +17029,6 @@
     "mailingList.marketing": {
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correus de màrqueting (butlletins, promocions)"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Marketin-mezuak (buletinak, promozioak)"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Correos de márketing (boletíns, promocións)"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -18904,60 +17275,6 @@
       "comment": "VoiceOver announcement for the vote count on a feedback row. %lld is the number of votes.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld vot"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld vots"
-                }
-              }
-            }
-          }
-        },
-        "eu": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "boto %lld"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld boto"
-                }
-              }
-            }
-          }
-        },
-        "gl": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld voto"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld votos"
-                }
-              }
-            }
-          }
-        },
         "en": {
           "variations": {
             "plural": {
@@ -19159,9 +17476,6 @@
     "accessibility.status": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Estat: %@" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Egoera: %@" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Estado: %@" } },
         "en": { "stringUnit": { "state": "translated", "value": "Status: %@" } },
         "es": { "stringUnit": { "state": "translated", "value": "Estado: %@" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Statut : %@" } },
@@ -19207,9 +17521,6 @@
     "accessibility.category": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Categoria: %@" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Kategoria: %@" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Categoría: %@" } },
         "en": { "stringUnit": { "state": "translated", "value": "Category: %@" } },
         "es": { "stringUnit": { "state": "translated", "value": "Categoría: %@" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Catégorie : %@" } },
@@ -19256,60 +17567,6 @@
       "comment": "VoiceOver announcement for the comment count on a feedback row. %lld is the number of comments.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentari"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentaris"
-                }
-              }
-            }
-          }
-        },
-        "eu": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "iruzkin %lld"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld iruzkin"
-                }
-              }
-            }
-          }
-        },
-        "gl": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentario"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld comentarios"
-                }
-              }
-            }
-          }
-        },
         "en": {
           "variations": {
             "plural": {
@@ -19511,9 +17768,6 @@
     "accessibility.rejectionReason": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Motiu del rebuig: %@" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Baztertzeko arrazoia: %@" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Motivo do rexeitamento: %@" } },
         "en": { "stringUnit": { "state": "translated", "value": "Rejection reason: %@" } },
         "es": { "stringUnit": { "state": "translated", "value": "Motivo de rechazo: %@" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Raison du rejet : %@" } },
@@ -19559,9 +17813,6 @@
     "accessibility.vote.hint": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per votar" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz bozkatzeko" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para votar" } },
         "en": { "stringUnit": { "state": "translated", "value": "Double tap to vote" } },
         "es": { "stringUnit": { "state": "translated", "value": "Toca dos veces para votar" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Touchez deux fois pour voter" } },
@@ -19607,9 +17858,6 @@
     "accessibility.unvote.hint": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per treure el teu vot" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz zure botoa kentzeko" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para quitar o teu voto" } },
         "en": { "stringUnit": { "state": "translated", "value": "Double tap to remove your vote" } },
         "es": { "stringUnit": { "state": "translated", "value": "Toca dos veces para quitar tu voto" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Touchez deux fois pour retirer votre vote" } },
@@ -19656,24 +17904,6 @@
       "comment": "VoiceOver hint on the vote dialog's marketing-emails sub-toggle, shown when the mailing-list opt-in is enabled.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Subscriu aquesta adreça electrònica a les novetats del producte i als correus promocionals."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Helbide elektroniko hau produktuaren berrietara eta promozio-mezuetara harpidetzen du."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Subscribe este enderezo electrónico ás novidades do produto e aos correos promocionais."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -19725,24 +17955,6 @@
       "comment": "VoiceOver hint on the vote dialog's operational-emails sub-toggle, shown when the mailing-list opt-in is enabled.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Subscriu aquesta adreça electrònica als correus de servei i del compte."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Helbide elektroniko hau zerbitzuari eta kontuari buruzko mezuetara harpidetzen du."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Subscribe este enderezo electrónico aos correos de servizo e da conta."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -19794,24 +18006,6 @@
       "comment": "VoiceOver hint on the vote dialog's notify-on-status-change toggle. Also explains why the toggle is disabled while no email address is entered.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cal una adreça electrònica. Envia un correu quan canviï l'estat d'aquest comentari."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Helbide elektroniko bat behar da. Mezu bat bidaltzen du iritzi honen egoera aldatzen denean."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Require un enderezo electrónico. Envía un correo cando cambie o estado deste comentario."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -19862,9 +18056,6 @@
     "accessibility.voting.closed": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "La votació està tancada" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Bozketa itxita dago" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "A votación está pechada" } },
         "en": { "stringUnit": { "state": "translated", "value": "Voting is closed" } },
         "es": { "stringUnit": { "state": "translated", "value": "La votación está cerrada" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Le vote est terminé" } },
@@ -19910,9 +18101,6 @@
     "accessibility.voted": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Votat" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Bozkatuta" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Votado" } },
         "en": { "stringUnit": { "state": "translated", "value": "Voted" } },
         "es": { "stringUnit": { "state": "translated", "value": "Votado" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Voté" } },
@@ -19958,9 +18146,6 @@
     "accessibility.notVoted": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "No votat" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Bozkatu gabe" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Non votado" } },
         "en": { "stringUnit": { "state": "translated", "value": "Not voted" } },
         "es": { "stringUnit": { "state": "translated", "value": "No votado" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Non voté" } },
@@ -20006,9 +18191,6 @@
     "accessibility.viewDetails": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per veure'n els detalls" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz xehetasunak ikusteko" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para ver os detalles" } },
         "en": { "stringUnit": { "state": "translated", "value": "Double tap to view details" } },
         "es": { "stringUnit": { "state": "translated", "value": "Toca dos veces para ver detalles" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Touchez deux fois pour voir les détails" } },
@@ -20054,9 +18236,6 @@
     "accessibility.loading.feedback": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "S'estan carregant els comentaris" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Iritziak kargatzen" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Cargando comentarios" } },
         "en": { "stringUnit": { "state": "translated", "value": "Loading feedback" } },
         "es": { "stringUnit": { "state": "translated", "value": "Cargando comentarios" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Chargement des retours" } },
@@ -20102,9 +18281,6 @@
     "accessibility.loading.comments": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "S'estan carregant els comentaris" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Iruzkinak kargatzen" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Cargando comentarios" } },
         "en": { "stringUnit": { "state": "translated", "value": "Loading comments" } },
         "es": { "stringUnit": { "state": "translated", "value": "Cargando comentarios" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Chargement des commentaires" } },
@@ -20151,24 +18327,6 @@
       "comment": "VoiceOver label for the small indicator shown while the feedback list refreshes with rows still on screen. Trailing ellipsis conveys an ongoing action.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "S'estan actualitzant els comentaris…"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iritziak freskatzen…"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Actualizando comentarios…"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -20219,9 +18377,6 @@
     "accessibility.addComment": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Afegeix un comentari" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Gehitu iruzkin bat" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Engadir un comentario" } },
         "en": { "stringUnit": { "state": "translated", "value": "Add a comment" } },
         "es": { "stringUnit": { "state": "translated", "value": "Agregar un comentario" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Ajouter un commentaire" } },
@@ -20267,9 +18422,6 @@
     "accessibility.postComment": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Publica el comentari" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Argitaratu iruzkina" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Publicar comentario" } },
         "en": { "stringUnit": { "state": "translated", "value": "Post comment" } },
         "es": { "stringUnit": { "state": "translated", "value": "Publicar comentario" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Publier le commentaire" } },
@@ -20315,9 +18467,6 @@
     "accessibility.form.required": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Obligatori" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Nahitaezkoa" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Obrigatorio" } },
         "en": { "stringUnit": { "state": "translated", "value": "Required" } },
         "es": { "stringUnit": { "state": "translated", "value": "Obligatorio" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Obligatoire" } },
@@ -20363,9 +18512,6 @@
     "accessibility.form.optional": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Opcional" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Aukerakoa" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Opcional" } },
         "en": { "stringUnit": { "state": "translated", "value": "Optional" } },
         "es": { "stringUnit": { "state": "translated", "value": "Opcional" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Facultatif" } },
@@ -20411,9 +18557,6 @@
     "accessibility.form.description.hint": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Obligatori. Descriu el teu comentari amb detall" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Nahitaezkoa. Deskribatu zure iritzia xehetasunez" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Obrigatorio. Describe o teu comentario en detalle" } },
         "en": { "stringUnit": { "state": "translated", "value": "Required. Describe your feedback in detail" } },
         "es": { "stringUnit": { "state": "translated", "value": "Obligatorio. Describe tu comentario en detalle" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Obligatoire. Décrivez votre retour en détail" } },
@@ -20459,9 +18602,6 @@
     "accessibility.submit.hint": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Toca dues vegades per enviar el comentari" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Sakatu bi aldiz iritzia bidaltzeko" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Toca dúas veces para enviar o comentario" } },
         "en": { "stringUnit": { "state": "translated", "value": "Double tap to submit feedback" } },
         "es": { "stringUnit": { "state": "translated", "value": "Toca dos veces para enviar comentario" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Touchez deux fois pour soumettre" } },
@@ -20507,9 +18647,6 @@
     "accessibility.submit.disabled.hint": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Omple els camps obligatoris per enviar" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Bete nahitaezko eremuak bidaltzeko" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Enche os campos obrigatorios para enviar" } },
         "en": { "stringUnit": { "state": "translated", "value": "Fill in required fields to submit" } },
         "es": { "stringUnit": { "state": "translated", "value": "Complete los campos obligatorios para enviar" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Remplissez les champs obligatoires" } },
@@ -20555,9 +18692,6 @@
     "accessibility.submitting": {
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "S'està enviant el comentari" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Iritzia bidaltzen" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Enviando comentario" } },
         "en": { "stringUnit": { "state": "translated", "value": "Submitting feedback" } },
         "es": { "stringUnit": { "state": "translated", "value": "Enviando comentario" } },
         "fr": { "stringUnit": { "state": "translated", "value": "Envoi du retour en cours" } },
@@ -20604,24 +18738,6 @@
       "comment": "VoiceOver hint on the Show original / Show translation button.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alterna entre el text traduït i l'original."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Itzulitako testuaren eta jatorrizkoaren artean txandakatzen du."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Alterna entre o texto traducido e o orixinal."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -20673,24 +18789,6 @@
       "comment": "VoiceOver-only spoken form of the visible arrow affordance translation.translatedFromTo. %1$@ is the source language name, %2$@ the target. This one IS a sentence and SHOULD be inflected naturally — articles and case endings belong here. Sibling of accessibility.translation.toggleHint.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Idioma original: %1$@. Traduït a: %2$@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Jatorrizko hizkuntza: %1$@. Itzulpenaren hizkuntza: %2$@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Traducido do %1$@ ao %2$@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -20937,24 +19035,6 @@
       "comment": "Section heading in the list Sort & Filter menu above the four sort options.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordena per"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordenatu honen arabera"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ordenar por"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -21201,24 +19281,6 @@
       "comment": "Section heading in the list Sort & Filter menu above the Status and Category submenus.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtra"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iragazi"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtrar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -21465,24 +19527,6 @@
       "comment": "Label of the Category submenu picker in the list Sort & Filter menu.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Categoria"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kategoria"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Categoría"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -21729,24 +19773,6 @@
       "comment": "Status submenu option that removes the status filter.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tots els estats"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Egoera guztiak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todos os estados"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -21993,24 +20019,6 @@
       "comment": "Category submenu option that removes the category filter.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Totes les categories"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kategoria guztiak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Todas as categorías"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -22257,24 +20265,6 @@
       "comment": "Destructive menu item, and the button in the no-matching-requests state, that removes the status and category filters. Sort and search text are kept.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esborra els filtres"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Garbitu iragazkiak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrar filtros"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -22521,24 +20511,6 @@
       "comment": "Display name for the SET of feature requests, used in the Category filter menu and the \"Filtered by\" row. Not a count-based plural.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Sol·licituds de funció"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Eginbide-eskaerak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Solicitudes de función"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -22785,24 +20757,6 @@
       "comment": "Display name for the SET of bug reports, used in the Category filter menu and the \"Filtered by\" row. Not a count-based plural.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Informes d'error"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Akats-txostenak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Informes de erro"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -23049,24 +21003,6 @@
       "comment": "Display name for the SET of improvements, used in the Category filter menu and the \"Filtered by\" row. Not a count-based plural.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Millores"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hobekuntzak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Melloras"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -23313,24 +21249,6 @@
       "comment": "Display name for the SET of requests in the Other category, used in the Category filter menu and the \"Filtered by\" row. Not a count-based plural.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Altres"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bestelakoak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Outros"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -23577,24 +21495,6 @@
       "comment": "Visible row above the list while a filter is active. %@ is the already-joined active filter names (see filter.summary.join), shown in bold.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtrat per %@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iragazkia: %@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtrado por %@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -23841,24 +21741,6 @@
       "comment": "Joins the two active filter names in the visible \"Filtered by\" row. %1$@ is the plural category name, %2$@ the status name. Reorder or change the separator for your locale; keep both placeholders. The space before the separator is non-breaking so a wrapped line never starts with it.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@ · %2$@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -24105,24 +21987,6 @@
       "comment": "Borderless button at the trailing edge of the \"Filtered by\" row that removes the filters.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esborra"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Garbitu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -24369,24 +22233,6 @@
       "comment": "Title of the state shown when the active filters match no request. Claims only \"no match\", never completeness.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cap sol·licitud coincident"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bat datorren eskaerarik ez"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Non hai solicitudes coincidentes"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -24633,24 +22479,6 @@
       "comment": "Description in the no-matching-requests state. Claims only \"no match\", never completeness.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cap sol·licitud coincideix amb els filtres seleccionats."
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ez dago hautatutako iragazkiekin bat datorren eskaerarik."
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ningunha solicitude coincide cos filtros seleccionados."
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -24897,24 +22725,6 @@
       "comment": "VoiceOver value of the Sort & Filter menu and label of the filter row while filtered. %@ is the joined active filter names (see accessibility.filter.join).",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtrat per %@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Iragazkia: %@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Filtrado por %@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -25161,24 +22971,6 @@
       "comment": "Spoken join of the two active filter names. %1$@ is the plural category name, %2$@ the status name. Use the separator a screen reader pauses on; keep both placeholders.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@, %2$@"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@, %2$@"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$@, %2$@"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -25425,24 +23217,6 @@
       "comment": "VoiceOver action name on the filter row that removes the filters.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Esborra els filtres"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Garbitu iragazkiak"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Borrar filtros"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -25689,24 +23463,6 @@
       "comment": "VoiceOver hint on a voted vote control when the host does not allow removing votes. The control is disabled.",
       "extractionState": "manual",
       "localizations": {
-        "ca": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Ja has votat. Els vots no es poden treure"
-          }
-        },
-        "eu": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bozkatu duzu. Botoak ezin dira kendu"
-          }
-        },
-        "gl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Xa votaches. Os votos non se poden quitar"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
@@ -25953,9 +23709,6 @@
       "comment": "Accessible name of the report and block menu (icon-only).",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Accions de contingut" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Edukiaren ekintzak" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Accións de contido" } },
         "en": { "stringUnit": { "state": "translated", "value": "Content actions" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Acciones de contenido" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Actions sur le contenu" } },
@@ -26002,9 +23755,6 @@
       "comment": "Acknowledgement after the reader blocks another user. Their content is hidden only for this reader.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Aquesta persona està bloquejada. Les seves publicacions i comentaris s'amaguen per a tu." } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Pertsona hau blokeatuta dago. Haren argitalpenak eta iruzkinak ezkutatuta daude zuretzat." } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Esta persoa está bloqueada. As súas publicacións e comentarios ocúltanse para ti." } },
         "en": { "stringUnit": { "state": "translated", "value": "This person is blocked. Their posts and comments are hidden for you." } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Esta persona está bloqueada. Sus publicaciones y comentarios se ocultan para ti." } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Cette personne est bloquée. Ses publications et commentaires sont masqués pour vous." } },
@@ -26051,9 +23801,6 @@
       "comment": "Menu action that hides another person's posts and comments from this reader.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Bloqueja l'usuari" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Blokeatu erabiltzailea" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Bloquear usuario" } },
         "en": { "stringUnit": { "state": "translated", "value": "Block User" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Bloquear usuario" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Bloquer l'utilisateur" } },
@@ -26100,9 +23847,6 @@
       "comment": "Footer on the feedback board, followed by the contact email for reporting objectionable content.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Per denunciar contingut inapropiat, contacta amb" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Eduki desegokia salatzeko, idatzi hona:" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Para denunciar contido inapropiado, contacta con" } },
         "en": { "stringUnit": { "state": "translated", "value": "To report objectionable content, contact" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Para denunciar contenido inapropiado, contacta con" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Pour signaler un contenu inapproprié, contactez" } },
@@ -26149,9 +23893,6 @@
       "comment": "Shown when the server refuses a post or comment that contains objectionable language.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Aquest contingut no està permès. Treu el llenguatge inapropiat i torna-ho a provar." } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Eduki hau ez dago baimenduta. Kendu hizkera desegokia eta saiatu berriro." } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Este contido non está permitido. Quita a linguaxe inapropiada e téntao de novo." } },
         "en": { "stringUnit": { "state": "translated", "value": "This content isn't allowed. Remove the objectionable language and try again." } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Este contenido no está permitido. Quita el lenguaje inapropiado e inténtalo de nuevo." } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Ce contenu n'est pas autorisé. Retirez le langage inapproprié et réessayez." } },
@@ -26198,9 +23939,6 @@
       "comment": "Report reason: harassment.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Assetjament" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Jazarpena" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Acoso" } },
         "en": { "stringUnit": { "state": "translated", "value": "Harassment" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Acoso" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Harcèlement" } },
@@ -26247,9 +23985,6 @@
       "comment": "Report reason: hate.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Odi" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Gorrotoa" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Odio" } },
         "en": { "stringUnit": { "state": "translated", "value": "Hate" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Odio" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Haine" } },
@@ -26296,9 +24031,6 @@
       "comment": "Report reason: other.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Altres" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Bestelakoa" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Outro" } },
         "en": { "stringUnit": { "state": "translated", "value": "Other" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Otro" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Autre" } },
@@ -26345,9 +24077,6 @@
       "comment": "Report reason: sexual content.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Contingut sexual" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Sexu-edukia" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Contido sexual" } },
         "en": { "stringUnit": { "state": "translated", "value": "Sexual content" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Contenido sexual" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Contenu sexuel" } },
@@ -26394,9 +24123,6 @@
       "comment": "Report reason: spam.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Contingut brossa" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Spama" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Spam" } },
         "en": { "stringUnit": { "state": "translated", "value": "Spam" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Spam" } },
@@ -26443,9 +24169,6 @@
       "comment": "Report reason: violence.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Violència" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Indarkeria" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Violencia" } },
         "en": { "stringUnit": { "state": "translated", "value": "Violence" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Violencia" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Violence" } },
@@ -26492,9 +24215,6 @@
       "comment": "Menu action that reports a feedback post or comment.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Denuncia" } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Salatu" } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Denunciar" } },
         "en": { "stringUnit": { "state": "translated", "value": "Report" } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Denunciar" } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Signaler" } },
@@ -26541,9 +24261,6 @@
       "comment": "Acknowledgement after a content report is stored.",
       "extractionState": "manual",
       "localizations": {
-        "ca": { "stringUnit": { "state": "translated", "value": "Gràcies. Revisarem aquesta denúncia." } },
-        "eu": { "stringUnit": { "state": "translated", "value": "Eskerrik asko. Salaketa hau berrikusiko dugu." } },
-        "gl": { "stringUnit": { "state": "translated", "value": "Grazas. Revisaremos esta denuncia." } },
         "en": { "stringUnit": { "state": "translated", "value": "Thanks. We'll review this report." } },
         "es": { "stringUnit": { "state": "needs_review", "value": "Gracias. Revisaremos esta denuncia." } },
         "fr": { "stringUnit": { "state": "needs_review", "value": "Merci. Nous examinerons ce signalement." } },
