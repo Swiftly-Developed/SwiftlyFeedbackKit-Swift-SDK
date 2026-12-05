@@ -1123,7 +1123,7 @@ struct MetricsSourceGateTests {
     }
 }
 
-// MARK: - G9 · the String Catalog, in all eleven locales
+// MARK: - G9 · the String Catalog, in every shipped locale
 
 @Suite("MetricsStringCatalog")
 struct MetricsStringCatalogTests {
@@ -1183,7 +1183,7 @@ struct MetricsStringCatalogTests {
         let sibling = try #require(strings["error.badRequest.message"])
         let siblingLocalizations = try #require(sibling["localizations"] as? [String: Any])
         let locales = Set(siblingLocalizations.keys)
-        #expect(locales.count == 11, "the SDK ships \(locales.count) locales: \(locales.sorted())")
+        #expect(locales == CatalogLocaleCoverageTests.allLocales, "the SDK ships \(locales.count) locales: \(locales.sorted())")
         #expect(locales.contains("en"))
 
         var missing: [String] = []
