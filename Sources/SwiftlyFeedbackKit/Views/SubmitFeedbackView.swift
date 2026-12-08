@@ -21,6 +21,15 @@ public struct SubmitFeedbackView: View {
         self.onDismiss = onDismiss
     }
 
+    /// A form that opens with `title` already filled in, such as "Printer: Brother QL-1110", for a
+    /// request that starts from a specific place in your app. The person can still change it.
+    public init(title: String, swiftlyFeedback: SwiftlyFeedback? = nil, onDismiss: @escaping () -> Void = {}) {
+        self.init(swiftlyFeedback: swiftlyFeedback, onDismiss: onDismiss)
+        let model = SubmitFeedbackViewModel()
+        model.title = title
+        _viewModel = State(initialValue: model)
+    }
+
     /// The form's small notes. macOS's secondary label misses the contrast audit at this size.
     private static var noteColor: Color {
         #if os(macOS)

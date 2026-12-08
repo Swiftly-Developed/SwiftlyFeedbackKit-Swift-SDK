@@ -248,6 +248,9 @@ SubmitFeedbackView {
     // Called when the view is dismissed
     print("Feedback submitted or cancelled")
 }
+
+// With the title filled in (the person can still edit it)
+SubmitFeedbackView(title: "Printer: Brother QL-1110")
 ```
 
 **Features:**

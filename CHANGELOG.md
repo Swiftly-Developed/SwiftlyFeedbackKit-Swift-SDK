@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.3.4] - 2026-12-08
+
+### Added
+
+- **`SubmitFeedbackView(title:)`** opens the form with its title filled in, for a request that starts from a specific place in the app (for example "Printer: Brother QL-1110"). The person can still edit it. Additive: the existing initializer is unchanged.
+
 ## [2.3.3] - 2026-12-05
 
 ### Changed

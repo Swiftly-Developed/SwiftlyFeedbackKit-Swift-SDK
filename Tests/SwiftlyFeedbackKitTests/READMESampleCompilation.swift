@@ -123,6 +123,7 @@ enum READMESamples {
             FeedbackListView()
             FeedbackListView(title: String(localized: "Feature Requests"))
             SubmitFeedbackView { }
+            SubmitFeedbackView(title: "Printer: Brother QL-1110")
         }
     }
 }
