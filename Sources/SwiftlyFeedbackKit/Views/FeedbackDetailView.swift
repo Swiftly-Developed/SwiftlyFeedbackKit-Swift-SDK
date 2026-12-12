@@ -245,6 +245,9 @@ public struct FeedbackDetailView: View {
             .frame(maxWidth: 760, alignment: .leading)
             .frame(maxWidth: .infinity, alignment: .leading)
         }
+        // The request keeps a readable column beside the comments: without a minimum the inspector took the width
+        // and the title and facts broke mid-word in a narrow window.
+        .frame(minWidth: 360)
         .inspector(isPresented: Binding(
             get: { config.showCommentSection && showingComments },
             set: { showingComments = $0 }
@@ -255,7 +258,7 @@ public struct FeedbackDetailView: View {
                 target: resolvedTarget,
                 onCommenterBlocked: { onModerationChange(.blockedCommenter) }
             )
-            .inspectorColumnWidth(min: 300, ideal: 380, max: 560)
+            .inspectorColumnWidth(min: 260, ideal: 320, max: 560)
         }
     }
     #endif
@@ -382,8 +385,28 @@ struct FeedbackDetailHeaderView<Vote: View>: View {
     }
 
     #if os(macOS)
+    /// Status, category and submission date.
+    @ViewBuilder private var facts: some View {
+        if config.showStatusBadge {
+            FeedbackStatusEyebrowView(status: feedback.status, usesPrimaryText: true)
+        }
+        if config.showCategoryBadge {
+            Label(feedback.category.localizedDisplayName, systemImage: feedback.category.iconName)
+                .labelStyle(FeedbackShowcaseBaselineLabelStyle())
+                .font(.footnote)
+                // .secondary sampled under 4.5:1 in the contrast audit.
+                .foregroundStyle(.primary)
+        }
+        if let createdAt = feedback.createdAt {
+            Text(String(localized: .feedbackDetailSubmitted(createdAt.formatted(date: .abbreviated, time: .shortened))))
+                .font(.footnote)
+                // .secondary sampled under 4.5:1 in the contrast audit.
+                .foregroundStyle(.primary)
+        }
+    }
+
     /// Title first, the vote on its trailing edge; status, category and date as one
-    /// line of facts under it, then the description.
+    /// line of facts under it (one per line when the column is narrow), then the description.
     private var macOSHeader: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(alignment: .firstTextBaseline, spacing: voteSpacing) {
@@ -395,23 +418,10 @@ struct FeedbackDetailHeaderView<Vote: View>: View {
                 vote
             }
 
-            HStack(alignment: .firstTextBaseline, spacing: 14) {
-                if config.showStatusBadge {
-                    FeedbackStatusEyebrowView(status: feedback.status, usesPrimaryText: true)
-                }
-                if config.showCategoryBadge {
-                    Label(feedback.category.localizedDisplayName, systemImage: feedback.category.iconName)
-                        .labelStyle(FeedbackShowcaseBaselineLabelStyle())
-                        .font(.footnote)
-                        // .secondary sampled under 4.5:1 in the contrast audit.
-                        .foregroundStyle(.primary)
-                }
-                if let createdAt = feedback.createdAt {
-                    Text(String(localized: .feedbackDetailSubmitted(createdAt.formatted(date: .abbreviated, time: .shortened))))
-                        .font(.footnote)
-                        // .secondary sampled under 4.5:1 in the contrast audit.
-                        .foregroundStyle(.primary)
-                }
+            // One line of facts where it fits, else one fact per line: a narrow column broke them mid-word.
+            ViewThatFits(in: .horizontal) {
+                HStack(alignment: .firstTextBaseline, spacing: 14) { facts }
+                VStack(alignment: .leading, spacing: 4) { facts }
             }
 
             Divider()

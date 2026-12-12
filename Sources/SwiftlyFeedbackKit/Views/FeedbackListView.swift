@@ -241,11 +241,15 @@ public struct FeedbackListView: View {
                     Task { await viewModel.loadFeedback() }
                 }
             }
+            // Not on the Mac: there a refreshable List keeps an empty pull-to-refresh row above the first request,
+            // and the toolbar's Refresh (⌘R) already reloads.
+            #if !os(macOS)
             .refreshable {
                 // The system pull spinner is the refresh indicator here — the
                 // inset capsule is for programmatic refreshes only (no doubling).
                 await viewModel.loadFeedback(isUserPull: true)
             }
+            #endif
             .task {
                 await viewModel.loadFeedbackIfNeeded()
             }
